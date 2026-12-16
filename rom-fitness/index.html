@@ -1,98 +1,201 @@
 <!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>רום פיטנס סנטר | סטודיו אימונים ותזונה בראשון לציון</title><meta name="description" content="⭐ 4.9 מתוך 54 ביקורות בגוגל · שדרות יעקב 50, ראשון לציון · דברו איתנו בוואטסאפ">
+<title>רום פיטנס סנטר | סטודיו אימונים ותזונה בראשון לציון</title><meta name="description" content="⭐ 4.9 מתוך 54 ביקורות בגוגל · אימוני כוח, פילאטיס וליווי תזונה צמוד · שדרות יעקב 50">
 <meta property="og:type" content="website"><meta property="og:title" content="רום פיטנס סנטר | סטודיו אימונים ותזונה בראשון לציון">
-<meta property="og:description" content="⭐ 4.9 מתוך 54 ביקורות בגוגל · שדרות יעקב 50, ראשון לציון · דברו איתנו בוואטסאפ"><meta property="og:url" content="https://rtl-templates.github.io/rom-fitness/">
-<meta property="og:locale" content="he_IL"><meta name="theme-color" content="#0d0f0e">
+<meta property="og:description" content="⭐ 4.9 מתוך 54 ביקורות בגוגל · אימוני כוח, פילאטיס וליווי תזונה צמוד · שדרות יעקב 50"><meta property="og:url" content="https://rtl-templates.github.io/rom-fitness/">
+<meta property="og:locale" content="he_IL"><meta name="theme-color" content="#0a0a0a">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;700;800;900&display=swap" rel="stylesheet"><style>
-:root{--bg:#0d0f0e;--ink:#f1f4f0;--mut:#8f9a93;--lime:#c6ff3d;--card:#161a18;--line:#ffffff1a}
-*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800;900&display=swap" rel="stylesheet"><link rel="preload" as="image" href="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=2000&q=75"><style>
+:root{--bg:#0a0a0a;--ink:#f4f1ea;--mut:#9b978f;--acc:#d7ff3a;--line:#ffffff1c;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{background:var(--bg);color:var(--ink);font-family:"Heebo",sans-serif;font-size:18px;line-height:1.6;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-nav{display:flex;justify-content:space-between;align-items:center;padding:20px 5vw;position:sticky;top:0;z-index:5;background:#0d0f0ecc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.logo{font-weight:900;font-size:24px;letter-spacing:-.5px}.logo b{color:var(--lime)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 28px;border-radius:12px;font-weight:800;transition:.25s}
-.btn.lime{background:var(--lime);color:#0d0f0e}.btn.lime:hover{transform:translateY(-3px);box-shadow:0 14px 30px -10px #c6ff3d88}
-.btn.ghost{border:1.5px solid var(--line)}.btn.ghost:hover{border-color:var(--lime);color:var(--lime)}
-.hero{position:relative;padding:90px 5vw 60px;overflow:hidden}
-.hero:before{content:"";position:absolute;width:700px;height:700px;left:-200px;top:-200px;background:radial-gradient(circle,#c6ff3d22,transparent 60%);pointer-events:none}
-.tag{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14px;color:var(--mut)}
-.tag i{width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 0 #c6ff3d;animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px #c6ff3d00}}
-h1{font-weight:900;font-size:clamp(54px,9vw,140px);line-height:.92;letter-spacing:-3px;margin:26px 0}
-h1 .o{-webkit-text-stroke:2px var(--ink);color:transparent}h1 .l{color:var(--lime)}
-.sub{max-width:560px;color:var(--mut);font-size:20px}
-.cta{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:70px}
-.stat{padding:30px 5vw 30px 0}.stat+.stat{border-right:1px solid var(--line);padding-right:30px}
-.stat b{display:block;font-size:clamp(40px,5vw,68px);font-weight:900;line-height:1;color:var(--lime)}
-.stat span{color:var(--mut);font-size:15px}
-.marq{overflow:hidden;border-bottom:1px solid var(--line);padding:22px 0;white-space:nowrap}
-.marq div{display:inline-block;animation:mq 26s linear infinite;font-weight:900;font-size:40px;letter-spacing:-1px}
-.marq span{margin:0 28px}.marq .s{color:var(--lime)}
+a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
+::selection{background:var(--acc);color:#000}
+/* loader */
+.ld{position:fixed;inset:0;z-index:100;background:var(--acc);display:grid;place-items:center;transition:clip-path 1s var(--ease) .5s;clip-path:inset(0 0 0 0)}
+.ld b{font-weight:900;font-size:clamp(40px,8vw,90px);color:#0a0a0a;letter-spacing:-2px;overflow:hidden;display:block}
+.ld b span{display:inline-block;animation:up .7s var(--ease) both}
+body.ok .ld{clip-path:inset(0 0 100% 0)}
+@keyframes up{from{transform:translateY(110%)}}
+.demo{position:relative;z-index:20}
+/* nav */
+nav{position:fixed;top:36px;left:0;right:0;z-index:30;display:flex;justify-content:space-between;align-items:center;padding:18px 4vw;transition:.4s}
+nav.s{top:0;background:#0a0a0ad9;backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:12px 4vw}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.5px;display:flex;gap:8px;align-items:center}.logo i{width:10px;height:10px;background:var(--acc);border-radius:50%}
+.nl{display:flex;gap:30px;font-size:15px;color:#ddd}.nl a{position:relative}.nl a:after{content:"";position:absolute;bottom:-4px;right:0;width:0;height:1.5px;background:var(--acc);transition:.3s var(--ease)}.nl a:hover:after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:16px;transition:.35s var(--ease);white-space:nowrap}
+.btn.a{background:var(--acc);color:#0a0a0a}.btn.a:hover{transform:scale(1.04)}
+.btn.g{border:1px solid #ffffff40;backdrop-filter:blur(8px)}.btn.g:hover{background:#fff;color:#000}
+.btn svg{width:18px;height:18px}
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;overflow:hidden;display:flex;align-items:flex-end}
+.hero img{position:absolute;inset:0;width:100%;height:115%;object-fit:cover;object-position:60% 30%;transform:scale(1.15);transition:transform 2.4s var(--ease) .6s;will-change:transform}
+body.ok .hero img{transform:scale(1)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0a0a0a 2%,#0a0a0a99 35%,#0a0a0a22 70%,#0a0a0a88)}
+.hc{position:relative;z-index:2;padding:0 4vw 9vh;width:100%}
+.kick{display:inline-flex;gap:10px;align-items:center;font-size:14px;letter-spacing:3px;color:var(--acc);margin-bottom:22px}
+.kick:before{content:"";width:34px;height:1px;background:var(--acc)}
+h1{font-weight:900;font-size:clamp(56px,11vw,180px);line-height:.88;letter-spacing:-.04em}
+.ln{display:block;overflow:hidden;padding-bottom:.06em}.ln span{display:inline-block;transform:translateY(105%);transition:transform 1.2s var(--ease)}
+body.ok .ln span{transform:none}.ln:nth-child(2) span{transition-delay:.12s}.ln:nth-child(3) span{transition-delay:.24s}
+h1 em{font-style:normal;color:var(--acc)}
+.hb{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:34px;flex-wrap:wrap}
+.hb p{max-width:440px;color:#d6d2ca;font-size:19px}
+.rate{display:flex;gap:14px;align-items:center;font-size:14px;color:#cfcac0}.rate b{font-size:40px;font-weight:900;color:#fff;line-height:1}.rate .st{color:var(--acc);letter-spacing:2px}
+.scroll{position:absolute;bottom:24px;left:4vw;z-index:2;font-size:12px;letter-spacing:3px;color:#aaa;writing-mode:vertical-rl}
+/* marquee */
+.mq{border-block:1px solid var(--line);overflow:hidden;padding:26px 0;white-space:nowrap}
+.mq div{display:inline-flex;animation:mq 30s linear infinite}
+.mq span{font-weight:900;font-size:clamp(30px,4.5vw,64px);letter-spacing:-1px;padding:0 30px;display:flex;align-items:center;gap:60px}
+.mq span:after{content:"";width:14px;height:14px;background:var(--acc);border-radius:50%}
+.mq span:nth-child(even){-webkit-text-stroke:1.2px var(--ink);color:transparent}
 @keyframes mq{to{transform:translateX(50%)}}
-section{padding:110px 5vw}
-h2{font-weight:900;font-size:clamp(38px,5vw,72px);line-height:1;letter-spacing:-2px;margin-bottom:50px}h2 em{font-style:normal;color:var(--lime)}
-.prog{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px;position:relative;overflow:hidden;transition:.35s}
-.card:hover{border-color:#c6ff3d66;transform:translateY(-6px)}
-.card svg{width:46px;height:46px;stroke:var(--lime);fill:none;stroke-width:1.8;margin-bottom:26px}
-.card h3{font-size:26px;font-weight:800;margin-bottom:10px}.card p{color:var(--mut)}
-.card .n{position:absolute;top:18px;left:24px;font-weight:900;font-size:70px;color:#ffffff08;line-height:1}
-.split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
-.coach{aspect-ratio:1;border-radius:28px;background:linear-gradient(160deg,#1d231f,#0d0f0e);border:1px solid var(--line);position:relative;overflow:hidden;display:grid;place-items:center}
-.coach svg{width:70%;height:70%}
-.ring{stroke-dasharray:640;stroke-dashoffset:640;transition:2.2s ease}.in .ring{stroke-dashoffset:120}
-.list li{list-style:none;display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line);font-size:19px}
-.list li:before{content:"→";color:var(--lime);font-weight:900}
-.rev{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.r{background:var(--card);border-radius:22px;padding:30px;border:1px solid var(--line)}
-.r .st{color:var(--lime);letter-spacing:3px;margin-bottom:14px}.r p{font-size:17px}.r span{display:block;margin-top:16px;color:var(--mut);font-size:14px}
-.r.big{grid-column:span 2;background:var(--lime);color:#0d0f0e}.r.big .st{color:#0d0f0e}.r.big p{font-size:26px;font-weight:700;line-height:1.35}.r.big span{color:#0d0f0eaa}
-.hours{list-style:none}.hours li{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--line)}
-.hours li.today{color:var(--lime);font-weight:800}
-.final{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:32px;margin:0 5vw 40px;padding:90px 6vw}
-.final h2{margin-bottom:20px}.final p{color:var(--mut);margin-bottom:34px}
-footer{text-align:center;color:var(--mut);padding:30px 5vw 120px;font-size:15px}
-.rv{opacity:0;transform:translateY(40px);transition:.9s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
-.bar{display:none}
-@media(max-width:860px){.prog,.rev,.split{grid-template-columns:1fr}.r.big{grid-column:auto}.stats{grid-template-columns:1fr}
-.stat+.stat{border-right:0;border-top:1px solid var(--line);padding-right:0}.stat{padding:22px 0}
-section{padding:70px 5vw}h1{letter-spacing:-2px}nav .btn{display:none}.marq div{font-size:28px}
-.bar{display:flex;position:fixed;bottom:12px;left:12px;right:12px;z-index:9;gap:10px}.bar a{flex:1;justify-content:center}.bar .ghost{background:#0d0f0e}}
-</style></head><body><div class="demo" style="background:#c6ff3d;color:#0d0f0e;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px">זה אתר לדוגמה שהכנו במיוחד בשביל רום פיטנס סנטר</div><nav><div class="logo">ROM<b>.</b>FITNESS</div><a class="btn lime" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D">בואו נדבר</a></nav>
-<header class="hero"><span class="tag rv"><i></i>שדרות יעקב 50, ראשון לציון</span>
-<h1 class="rv">לא עוד<br><span class="o">מכון כושר.</span><br><span class="l">בית.</span></h1>
-<p class="sub rv">סטודיו לאימונים, פילאטיס וליווי תזונה צמוד. קבוצות קטנות, מאמנות שמכירות אותך בשם, וניב שזמין לך גם כשקשה.</p>
-<div class="cta rv"><a class="btn lime" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D">אני רוצה להתחיל</a><a class="btn ghost" href="tel:0542501308">054-250-1308</a></div>
-<div class="stats rv"><div class="stat"><b data-c="4.9">4.9</b><span>דירוג בגוגל, 54 ביקורות</span></div>
-<div class="stat"><b>14 ק״ג</b><span>ירדה מתאמנת אחת בתהליך, לפי הביקורת שלה</span></div>
-<div class="stat"><b>6 ימים</b><span>בשבוע, מ־7 בבוקר</span></div></div></header>
-<div class="marq"><div><span>אימוני כוח</span><span class='s'>✦</span><span>פילאטיס</span><span class='s'>✦</span><span>ליווי תזונה</span><span class='s'>✦</span><span>יחס אישי</span><span class='s'>✦</span><span>אימוני כוח</span><span class='s'>✦</span><span>פילאטיס</span><span class='s'>✦</span><span>ליווי תזונה</span><span class='s'>✦</span><span>יחס אישי</span><span class='s'>✦</span><span>אימוני כוח</span><span class='s'>✦</span><span>פילאטיס</span><span class='s'>✦</span><span>ליווי תזונה</span><span class='s'>✦</span><span>יחס אישי</span><span class='s'>✦</span><span>אימוני כוח</span><span class='s'>✦</span><span>פילאטיס</span><span class='s'>✦</span><span>ליווי תזונה</span><span class='s'>✦</span><span>יחס אישי</span><span class='s'>✦</span></div></div>
-<section><h2 class="rv">מה עושים <em>פה</em></h2><div class="prog">
-<div class="card rv"><span class="n">01</span><svg viewBox="0 0 24 24"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg><h3>אימוני כוח וחיטוב</h3><p>תוכנית אימון שבנויה עלייך, בקבוצה קטנה ובליווי מאמנת לאורך כל האימון.</p></div>
-<div class="card rv"><span class="n">02</span><svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2"/><path d="M12 7v6l-4 7M12 13l4 7M7 10h10"/></svg><h3>פילאטיס</h3><p>חיזוק, יציבה וגמישות עם מאמנות פילאטיס מנוסות.</p></div>
-<div class="card rv"><span class="n">03</span><svg viewBox="0 0 24 24"><path d="M12 3c4 3 6 6 6 10a6 6 0 0 1-12 0c0-4 2-7 6-10z"/><path d="M12 13v5"/></svg><h3>ליווי תזונה צמוד</h3><p>בלי דיאטות כאסח. אוכלים הכל, בכמויות נכונות, עם מישהו שבודק איתך כל יום.</p></div></div></section>
-<section style="padding-top:0"><div class="split"><div class="coach rv"><svg viewBox="0 0 240 240"><circle cx="120" cy="120" r="102" stroke="#ffffff14" stroke-width="10" fill="none"/>
-<circle class="ring" cx="120" cy="120" r="102" stroke="#c6ff3d" stroke-width="10" fill="none" stroke-linecap="round" transform="rotate(-90 120 120)"/>
-<text x="120" y="118" text-anchor="middle" fill="#f1f4f0" font-family="Heebo" font-weight="900" font-size="46">ניב</text>
-<text x="120" y="148" text-anchor="middle" fill="#8f9a93" font-family="Heebo" font-size="15">מאמן ומלווה תזונה</text></svg></div>
-<div class="rv"><h2>מישהו <em>שלא מוותר</em> עלייך</h2><ul class="list">
-<li>תוכנית אימון ותזונה שמותאמת לשגרה שלך</li><li>זמינות לשאלות בוואטסאפ, גם מחוץ לשעות</li>
-<li>אווירה משפחתית, עידוד ולא תחרות</li><li>ציוד חדש ומתוחזק</li></ul></div></div></section>
-<section style="padding-top:0"><h2 class="rv">מה <em>המתאמנות</em> אומרות</h2><div class="rev">
-<div class="r big rv"><div class="st">★★★★★</div><p>"הייתי כבר בכמה וכמה מכוני כושר וסטודיואים, אבל רק פה סוף סוף הרגשתי שהגעתי לבית."</p><span>מתאמנת, ביקורת בגוגל</span></div>
-<div class="r rv"><div class="st">★★★★★</div><p>"שנתיים אני מתאמנת אצל ניב. ירדתי 14 קילו, מאוד מרוצה."</p><span>מתאמנת, ביקורת בגוגל</span></div>
-<div class="r rv"><div class="st">★★★★★</div><p>"לא גרם לי לא לאכול, אלא לאכול הכל בכמויות הנכונות. ירדתי כ־8 ס״מ בהיקפים."</p><span>מתאמנת, ביקורת בגוגל</span></div>
-<div class="r rv"><div class="st">★★★★★</div><p>"מקצועיות וערכים במקום אחד. יחס אישי, כבוד הדדי, עידוד ולא תחרות."</p><span>מתאמן, ביקורת בגוגל</span></div>
-<div class="r rv"><div class="st">★★★★★</div><p>"אימונים מטורפים וליווי תזונתי שמותאם לשגרה שלי. קיבלתי מעל ומעבר."</p><span>מתאמנת, ביקורת בגוגל</span></div></div></section>
-<section style="padding-top:0"><div class="split"><div class="rv"><h2>שעות</h2><ul class="hours"><li data-d="0"><span>יום ראשון</span><b>7:00–21:00</b></li><li data-d="1"><span>יום שני</span><b>7:00–21:00</b></li><li data-d="2"><span>יום שלישי</span><b>7:00–21:00</b></li><li data-d="3"><span>יום רביעי</span><b>7:00–21:00</b></li><li data-d="4"><span>יום חמישי</span><b>7:00–21:00</b></li><li data-d="5"><span>יום שישי</span><b>7:00–14:00</b></li><li data-d="6"><span>יום שבת</span><b>סגור</b></li></ul></div>
-<div class="rv"><h2>איך <em>מגיעים</em></h2><p style="color:var(--mut);font-size:20px;margin-bottom:26px">שדרות יעקב 50, ראשון לציון</p>
-<div class="cta"><a class="btn ghost" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%2050%2C%20%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%9C%D7%A6%D7%99%D7%95%D7%9F&navigate=yes">Waze</a><a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%9D%20%D7%A4%D7%99%D7%98%D7%A0%D7%A1%20%D7%A1%D7%A0%D7%98%D7%A8%20%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%2050%2C%20%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%9C%D7%A6%D7%99%D7%95%D7%9F">Google Maps</a></div></div></div></section>
-<div class="final rv"><h2>היום הראשון<br>מתחיל <em>בהודעה אחת.</em></h2><p>כתבו לניב מה המטרה שלכם, והוא יחזור אליכם עם הצעה.</p><a class="btn lime" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D">שלחו הודעה בוואטסאפ</a></div>
-<footer>רום פיטנס סנטר · שדרות יעקב 50, ראשון לציון · 054-250-1308</footer>
-<div class="bar"><a class="btn ghost" href="tel:0542501308">התקשרו</a><a class="btn lime" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%A9%D7%9E%D7%95%D7%A2%20%D7%A2%D7%9C%20%D7%94%D7%90%D7%99%D7%9E%D7%95%D7%A0%D7%99%D7%9D">וואטסאפ</a></div><script>
+section{padding:140px 4vw}
+.eyb{font-size:13px;letter-spacing:4px;color:var(--mut);margin-bottom:22px;display:flex;gap:12px;align-items:center}.eyb b{color:var(--acc);font-weight:700}
+h2{font-weight:900;font-size:clamp(40px,6.4vw,100px);line-height:.95;letter-spacing:-.035em}
+h2 em{font-style:normal;color:var(--acc)}
+/* manifesto */
+.man p{font-size:clamp(26px,3.6vw,54px);line-height:1.2;font-weight:700;letter-spacing:-.02em;max-width:1300px}
+.man p span{color:#3a3936;transition:color .5s}.man p span.on{color:var(--ink)}
+/* programs */
+.pg{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:70px}
+.pc{position:relative;border-radius:22px;overflow:hidden;min-height:520px;display:flex;align-items:flex-end;isolation:isolate}
+.pc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.2s var(--ease)}
+.pc:hover img{transform:scale(1.06)}
+.pc:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#000d,#0000 60%)}
+.pc .in{padding:34px}.pc .n{position:absolute;top:24px;right:28px;font-size:14px;letter-spacing:3px;background:#0006;backdrop-filter:blur(8px);padding:6px 14px;border-radius:999px}
+.pc h3{font-size:clamp(30px,3vw,44px);font-weight:900;letter-spacing:-1px;line-height:1}.pc p{color:#d8d4cc;max-width:380px;margin-top:10px;font-size:17px}
+.c1{grid-column:span 7}.c2{grid-column:span 5}.c3{grid-column:span 5}.c4{grid-column:span 7}
+/* coach split */
+.cs{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center}
+.ph{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:4/5}
+.ph img{width:100%;height:120%;object-fit:cover;will-change:transform}
+.tagf{position:absolute;bottom:20px;right:20px;left:20px;background:#0a0a0acc;backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center}
+.tagf b{font-size:20px}.tagf span{font-size:14px;color:var(--mut)}
+.pts{margin-top:40px;border-top:1px solid var(--line)}
+.pts>div{display:grid;grid-template-columns:60px 1fr;padding:22px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.pts i{font-style:normal;color:var(--acc);font-weight:700;font-size:15px}.pts b{font-size:21px;display:block}.pts span{color:var(--mut);font-size:16px}
+/* numbers */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.nm{padding:50px 30px 10px 0;border-left:1px solid var(--line)}.nm:last-child{border-left:0}
+.nm b{display:block;font-weight:900;font-size:clamp(54px,6.5vw,104px);line-height:1;letter-spacing:-.04em}
+.nm b sup{font-size:.4em;color:var(--acc);vertical-align:top}
+.nm>span{color:var(--mut);font-size:15px;display:block;margin-top:12px;max-width:220px}
+/* quiz */
+.qz{background:var(--acc);color:#0a0a0a;border-radius:32px;margin:0 2vw;padding:110px 6vw;display:grid;grid-template-columns:1fr 1.1fr;gap:6vw;align-items:center}
+.qz h2 em{color:#0a0a0a;-webkit-text-stroke:0;text-decoration:underline;text-decoration-thickness:6px;text-underline-offset:10px}
+.qz .eyb{color:#0a0a0a99}.qz .eyb b{color:#0a0a0a}
+.step{display:none}.step.on{display:block;animation:fi .6s var(--ease)}@keyframes fi{from{opacity:0;transform:translateY(16px)}}
+.step h4{font-size:26px;font-weight:800;margin-bottom:20px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.opts button{font:inherit;font-weight:700;font-size:17px;text-align:right;padding:20px 22px;border-radius:16px;border:2px solid #0a0a0a;background:transparent;cursor:pointer;transition:.25s var(--ease);color:#0a0a0a}
+.opts button:hover,.opts button.sel{background:#0a0a0a;color:var(--acc)}
+.prog{height:4px;background:#0a0a0a22;border-radius:9px;margin-bottom:34px;overflow:hidden}.prog i{display:block;height:100%;width:33%;background:#0a0a0a;transition:width .5s var(--ease)}
+.res p{font-size:19px;margin-bottom:26px}.res .btn{background:#0a0a0a;color:var(--acc)}
+/* reviews */
+.rvw{display:grid;grid-template-columns:1.3fr 1fr;gap:16px;margin-top:70px}
+.big{grid-row:span 2;border:1px solid var(--line);border-radius:24px;padding:50px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(120% 100% at 100% 0,#d7ff3a14,transparent 60%)}
+.big p{font-size:clamp(24px,2.6vw,38px);font-weight:700;line-height:1.3;letter-spacing:-.01em}
+.sm{border:1px solid var(--line);border-radius:24px;padding:34px}.sm p{font-size:18px}
+.who{display:flex;gap:12px;align-items:center;margin-top:26px;color:var(--mut);font-size:14px}
+.who i{width:38px;height:38px;border-radius:50%;background:#1d1d1b;display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--acc)}
+.st5{color:var(--acc);letter-spacing:3px;font-size:15px;margin-bottom:18px}
+/* faq */
+.fq{display:grid;grid-template-columns:1fr 1.4fr;gap:6vw}
+details{border-bottom:1px solid var(--line);padding:26px 0}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;font-size:22px;font-weight:700}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--acc);font-size:30px;line-height:1;transition:transform .4s var(--ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mut);margin-top:14px;max-width:620px}
+/* visit */
+.vis{display:grid;grid-template-columns:1.2fr 1fr;gap:16px}
+.mapc{position:relative;border-radius:24px;overflow:hidden;min-height:440px}
+.mapc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.5) brightness(.55)}
+.mapc .in{position:relative;padding:44px;height:100%;display:flex;flex-direction:column;justify-content:flex-end}
+.mapc h3{font-size:clamp(32px,3.4vw,52px);font-weight:900;letter-spacing:-1px;line-height:1}
+.hrs{border:1px solid var(--line);border-radius:24px;padding:20px 34px}
+.hrs ul{list-style:none}.hrs li{display:flex;justify-content:space-between;padding:15px 0;border-bottom:1px solid var(--line);font-size:17px}.hrs li:last-child{border:0}
+.hrs li.today{color:var(--acc);font-weight:700}.hrs li.today span:after{content:"  · היום";font-size:13px}
+.open{display:inline-flex;gap:8px;align-items:center;font-size:14px;margin:14px 0 6px;color:var(--mut)}.open i{width:8px;height:8px;border-radius:50%;background:#666}.open.y i{background:var(--acc);box-shadow:0 0 12px var(--acc)}
+/* final */
+.fin{text-align:center;padding:180px 4vw 160px;position:relative;overflow:hidden}
+.fin h2{font-size:clamp(54px,10vw,170px)}
+.fin p{color:var(--mut);margin:26px auto 40px;max-width:520px;font-size:20px}
+footer{border-top:1px solid var(--line);padding:34px 4vw 120px;display:flex;justify-content:space-between;color:var(--mut);font-size:14px;flex-wrap:wrap;gap:10px}
+.rv{opacity:0;transform:translateY(50px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}.rv.in{opacity:1;transform:none}
+.mbar{display:none}
+@media(max-width:900px){
+nav{top:34px}.nl,nav .btn{display:none}section{padding:90px 5vw}
+.hc{padding-bottom:110px}.hb p{font-size:17px}.scroll{display:none}
+.pg{grid-template-columns:1fr}.c1,.c2,.c3,.c4{grid-column:auto}.pc{min-height:440px}
+.cs,.qz,.rvw,.fq,.vis{grid-template-columns:1fr}.big{grid-row:auto;padding:34px}
+.nums{grid-template-columns:1fr 1fr}.nm{padding:34px 0 20px;border-left:0;border-bottom:1px solid var(--line)}
+.qz{padding:70px 6vw;margin:0}.opts{grid-template-columns:1fr}
+.mbar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:40;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:#0a0a0ae6;backdrop-filter:blur(14px);border-top:1px solid var(--line);transform:translateY(100%);transition:transform .5s var(--ease)}
+.mbar.on{transform:none}.mbar a{flex:1;justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ln span,.rv{transform:none;opacity:1}}
+</style></head><body>
+<div class="ld"><b><span>ROM.FITNESS</span></b></div><div class="demo" style="background:#d7ff3a;color:#0a0a0a;font:500 13px/1.4 system-ui,sans-serif;text-align:center;padding:8px 14px">זה אתר לדוגמה שהכנו במיוחד בשביל רום פיטנס סנטר</div><nav id="nav"><a class="logo" href="#"><i></i>ROM FITNESS</a><div class="nl"><a href="#pg">אימונים</a><a href="#coach">הליווי</a><a href="#rv">מתאמנות</a><a href="#visit">שעות ומיקום</a></div><a class="btn a" href="#quiz">לשיחת היכרות</a></nav>
+<header class="hero"><img src="https://images.unsplash.com/photo-1550345332-09e3ac987658?auto=format&fit=crop&w=2000&q=75" alt="מתאמנת בסטודיו" fetchpriority="high">
+<div class="hc"><div class="kick">סטודיו בוטיק · ראשון לציון</div>
+<h1><span class="ln"><span>הגוף משתנה</span></span><span class="ln"><span>כשמישהו</span></span><span class="ln"><span><em>באמת</em> איתך.</span></span></h1>
+<div class="hb"><p>אימוני כוח, פילאטיס וליווי תזונה צמוד, בקבוצות קטנות בשדרות יעקב. בלי דיאטות כאסח ובלי להיות עוד מספר.</p>
+<div style="display:flex;gap:26px;align-items:center;flex-wrap:wrap"><div class="rate"><b>4.9</b><div><div class="st">★★★★★</div>54 ביקורות בגוגל</div></div><a class="btn a" href="#quiz">בואי נתחיל</a></div></div></div>
+<div class="scroll">גללי למטה</div></header>
+<div class="mq"><div><span>אימוני כוח</span><span>פילאטיס</span><span>ליווי תזונה</span><span>קבוצות קטנות</span><span>אימוני כוח</span><span>פילאטיס</span><span>ליווי תזונה</span><span>קבוצות קטנות</span><span>אימוני כוח</span><span>פילאטיס</span><span>ליווי תזונה</span><span>קבוצות קטנות</span><span>אימוני כוח</span><span>פילאטיס</span><span>ליווי תזונה</span><span>קבוצות קטנות</span></div></div>
+<section class="man"><div class="eyb"><b>01</b> הגישה</div><p id="man"><span>לא</span> <span>באת</span> <span>לפה</span> <span>בשביל</span> <span>עוד</span> <span>מנוי</span> <span>שתשכחי</span> <span>ממנו.</span> <span>באת</span> <span>כדי</span> <span>שמשהו</span> <span>ישתנה.</span> <span>אז</span> <span>כאן</span> <span>יש</span> <span>קבוצות</span> <span>קטנות,</span> <span>מאמנות</span> <span>שמכירות</span> <span>אותך</span> <span>בשם,</span> <span>תוכנית</span> <span>תזונה</span> <span>שמתאימה</span> <span>לחיים</span> <span>האמיתיים</span> <span>שלך,</span> <span>וניב</span> <span>שבודק</span> <span>מה</span> <span>שלומך</span> <span>גם</span> <span>ביום</span> <span>שקשה.</span></p></section>
+<section id="pg" style="padding-top:0"><div class="eyb rv"><b>02</b> מה עושים פה</div><h2 class="rv">ארבע דרכים<br>להתחזק <em>אצלנו</em></h2><div class="pg"><a href="#quiz" class="pc c1 rv"><img src="https://images.unsplash.com/photo-1758875569256-f37c438cac65?auto=format&fit=crop&w=1200&q=75" alt="אימוני כוח וחיטוב" loading="lazy"><span class="n">01</span><div class="in"><h3>אימוני כוח וחיטוב</h3><p>תוכנית שבנויה עלייך, משקולות אמיתיות ומאמנת שמתקנת כל תנועה.</p></div></a><a href="#quiz" class="pc c2 rv"><img src="https://images.unsplash.com/photo-1717500252573-d31d4bf5ddf1?auto=format&fit=crop&w=1200&q=75" alt="פילאטיס" loading="lazy"><span class="n">02</span><div class="in"><h3>פילאטיס</h3><p>חיזוק עמוק, יציבה וגמישות עם מאמנות פילאטיס מנוסות.</p></div></a><a href="#quiz" class="pc c3 rv"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1200&q=75" alt="ליווי תזונה צמוד" loading="lazy"><span class="n">03</span><div class="in"><h3>ליווי תזונה צמוד</h3><p>אוכלים הכל, בכמויות הנכונות. ניב בודק איתך כל יום מה אכלת ואיך את מרגישה.</p></div></a><a href="#quiz" class="pc c4 rv"><img src="https://images.unsplash.com/photo-1648542036561-e1d66a5ae2b1?auto=format&fit=crop&w=1200&q=75" alt="אימון אישי" loading="lazy"><span class="n">04</span><div class="in"><h3>אימון אישי</h3><p>אחד על אחד, למי שרוצה תוצאה מהירה וקשב מלא.</p></div></a></div></section>
+<section id="coach" style="padding-top:0"><div class="cs"><div class="ph rv"><img data-par src="https://images.unsplash.com/photo-1648542036561-e1d66a5ae2b1?auto=format&fit=crop&w=1200&q=75" alt="אימון אישי" loading="lazy"><div class="tagf"><div><b>ניב רום</b><br><span>מאמן ומלווה תזונה</span></div><a class="btn a" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%93%D7%91%D7%A8"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.3 0 .2 0 .8-.2 1.4z"/></svg>דברי איתו</a></div></div>
+<div><div class="eyb rv"><b>03</b> הליווי</div><h2 class="rv">מישהו<br>שלא <em>מוותר</em><br>עלייך.</h2>
+<div class="pts"><div class="rv"><i>01</i><div><b>תוכנית שמתאימה לשגרה שלך</b><span>אימונים ותזונה לפי הלו״ז, העבודה והילדים.</span></div></div>
+<div class="rv"><i>02</i><div><b>זמין בוואטסאפ, גם אחרי השעות</b><span>שאלה על ארוחה? נפילה באמצע השבוע? כותבים.</span></div></div>
+<div class="rv"><i>03</i><div><b>עידוד, לא תחרות</b><span>כל אחת מגיעה ממקום אחר, וכולן מתקבלות כמו שהן.</span></div></div></div></div></div></section>
+<section style="padding-top:0"><div class="nums">
+<div class="nm rv"><b data-n="4.9" data-d="1">0</b><span>דירוג ממוצע בגוגל, מתוך 54 ביקורות</span></div>
+<div class="nm rv"><b><span data-n="14">0</span><sup>ק״ג</sup></b><span>קילו שירדה מתאמנת אחת בתהליך, לפי הביקורת שלה</span></div>
+<div class="nm rv"><b><span data-n="8">0</span><sup>ס״מ</sup></b><span>בהיקפים, בליווי תזונה בלבד, לפי ביקורת אחרת</span></div>
+<div class="nm rv"><b><span data-n="6">0</span><sup>ימים</sup></b><span>בשבוע, החל מ־7 בבוקר</span></div></div></section>
+<div class="qz" id="quiz"><div><div class="eyb"><b>04</b> שלושה צעדים</div><h2>מה <em>המטרה</em><br>שלך?</h2><p style="margin-top:24px;font-size:19px;max-width:420px">עני על שתי שאלות קצרות, ונשלח לניב הודעה מוכנה. הוא יחזור אלייך עם הצעה שמתאימה בדיוק לך.</p></div>
+<div><div class="prog"><i id="pb"></i></div>
+<div class="step on" data-s="0"><h4>מה הכי חשוב לך עכשיו?</h4><div class="opts"><button>לרדת במשקל</button><button>להתחזק ולהתחטב</button><button>לחזור לכושר אחרי הפסקה</button><button>להרגיש טוב יותר עם עצמי</button></div></div>
+<div class="step" data-s="1"><h4>מה מעניין אותך?</h4><div class="opts"><button>אימונים בקבוצה קטנה</button><button>פילאטיס</button><button>ליווי תזונה</button><button>הכל ביחד</button></div></div>
+<div class="step res" data-s="2"><h4>מעולה, זה בדיוק מה שעושים פה.</h4><p id="sum"></p><a class="btn" id="go" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.3 0 .2 0 .8-.2 1.4z"/></svg>שלחי לניב בוואטסאפ</a></div></div></div>
+<section id="rv"><div class="eyb rv"><b>05</b> מתאמנות מספרות</div><h2 class="rv">״סוף סוף<br>הרגשתי <em>בבית</em>.״</h2><div class="rvw">
+<div class="big rv"><div><div class="st5">★★★★★</div><p>״בזכותו שיניתי את הגישה שלי כלפי אוכל, דיאטות ובעיקר כלפי עצמי. הביטחון העצמי והתחושה עם הגוף שלי השתנו לגמרי.״</p></div><div class="who"><i>מ</i>מתאמנת, ביקורת בגוגל</div></div>
+<div class="sm rv"><div class="st5">★★★★★</div><p>״שנתיים אני מתאמנת אצל ניב. ירדתי 14 קילו, מאוד מרוצה.״</p><div class="who"><i>מ</i>מתאמנת, ביקורת בגוגל</div></div>
+<div class="sm rv"><div class="st5">★★★★★</div><p>״הייתי בכמה וכמה מכוני כושר, אבל רק פה הרגשתי שהגעתי לבית. מתייחסים לכל מתאמנת באופן הכי אישי שיש.״</p><div class="who"><i>מ</i>מתאמנת, ביקורת בגוגל</div></div></div></section>
+<section style="padding-top:0"><div class="fq"><div><div class="eyb rv"><b>06</b> שאלות</div><h2 class="rv">לפני<br>שמתחילים</h2></div><div>
+<details class="rv"><summary>אני לא בכושר בכלל. זה מתאים לי?</summary><p>בדיוק בשביל זה יש קבוצות קטנות. המאמנת מתאימה כל תרגיל לרמה שלך, ומתקדמים בקצב שלך.</p></details>
+<details class="rv"><summary>איך עובד ליווי התזונה?</summary><p>מקבלים תוכנית שמתאימה לשגרה שלך, וניב בודק איתך לאורך היום בוואטסאפ. אוכלים הכל, בכמויות הנכונות.</p></details>
+<details class="rv"><summary>כמה פעמים בשבוע צריך להגיע?</summary><p>זה תלוי במטרה. בשיחת ההיכרות בונים יחד תוכנית שאפשר באמת לעמוד בה.</p></details>
+<details class="rv"><summary>איך מתחילים?</summary><p>שולחים הודעה בוואטסאפ, קובעים שיחת היכרות קצרה, ומתחילים.</p></details></div></div></section>
+<section id="visit" style="padding-top:0"><div class="vis"><div class="mapc rv"><img src="https://images.unsplash.com/photo-1637430308606-86576d8fef3c?auto=format&fit=crop&w=1400&q=75" alt="הסטודיו" loading="lazy"><div class="in"><div class="eyb"><b>07</b> איפה</div><h3>שדרות יעקב 50<br>ראשון לציון</h3>
+<div style="display:flex;gap:10px;margin-top:26px;flex-wrap:wrap"><a class="btn a" href="https://waze.com/ul?q=%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%2050%2C%20%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%9C%D7%A6%D7%99%D7%95%D7%9F&navigate=yes">ניווט ב־Waze</a><a class="btn g" href="https://www.google.com/maps/search/?api=1&query=%D7%A8%D7%95%D7%9D%20%D7%A4%D7%99%D7%98%D7%A0%D7%A1%20%D7%A1%D7%A0%D7%98%D7%A8%20%D7%A9%D7%93%D7%A8%D7%95%D7%AA%20%D7%99%D7%A2%D7%A7%D7%91%2050%2C%20%D7%A8%D7%90%D7%A9%D7%95%D7%9F%20%D7%9C%D7%A6%D7%99%D7%95%D7%9F">Google Maps</a></div></div></div>
+<div class="hrs rv"><div class="open" id="op"><i></i><span>שעות פעילות</span></div><ul><li data-d="0"><span>יום ראשון</span><b>7:00–21:00</b></li><li data-d="1"><span>יום שני</span><b>7:00–21:00</b></li><li data-d="2"><span>יום שלישי</span><b>7:00–21:00</b></li><li data-d="3"><span>יום רביעי</span><b>7:00–21:00</b></li><li data-d="4"><span>יום חמישי</span><b>7:00–21:00</b></li><li data-d="5"><span>יום שישי</span><b>7:00–14:00</b></li><li data-d="6"><span>יום שבת</span><b>סגור</b></li></ul></div></div></section>
+<div class="fin"><h2 class="rv">היום הראשון<br>מתחיל <em>עכשיו.</em></h2><p class="rv">הודעה אחת לניב, ושיחת היכרות קצרה. משם זה כבר תהליך.</p><a class="btn a rv" href="https://wa.me/972542501308?text=%D7%94%D7%99%D7%99%20%D7%A0%D7%99%D7%91%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%95%D7%A8%D7%95%D7%A6%D7%94%20%D7%9C%D7%94%D7%AA%D7%97%D7%99%D7%9C"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.3 0 .2 0 .8-.2 1.4z"/></svg>שלחי הודעה בוואטסאפ</a></div>
+<footer><span>רום פיטנס סנטר · שדרות יעקב 50, ראשון לציון</span><a href="tel:0542501308">054-250-1308</a></footer>
+<div class="mbar" id="mb"><a class="btn g" href="tel:0542501308">התקשרי</a><a class="btn a" href="#quiz"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.6.3 0 .2 0 .8-.2 1.4z"/></svg>בואי נתחיל</a></div>
+<script>
+const WA="972542501308";
+addEventListener('load',()=>setTimeout(()=>document.body.classList.add('ok'),700));setTimeout(()=>document.body.classList.add('ok'),2500);
+const nav=document.getElementById('nav'),mb=document.getElementById('mb'),heroImg=document.querySelector('.hero img'),par=[...document.querySelectorAll('[data-par]')];
+const man=[...document.querySelectorAll('#man span')];
+function onS(){const y=scrollY,h=innerHeight;nav.classList.toggle('s',y>60);mb.classList.toggle('on',y>h*.7);
+if(y<h&&document.body.classList.contains('ok'))heroImg.style.transform='translateY('+y*.25+'px)';
+par.forEach(i=>{const r=i.parentElement.getBoundingClientRect();i.style.transform='translateY('+((r.top-h/2)*-.08-40)+'px)'});
+const mp=document.getElementById('man').getBoundingClientRect();const k=Math.min(1,Math.max(0,(h*.85-mp.top)/(mp.height+h*.35)));const c=Math.floor(k*man.length);man.forEach((s,i)=>s.classList.toggle('on',i<c));}
+addEventListener('scroll',onS,{passive:true});onS();
+const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,t=+el.dataset.n,d=+(el.dataset.d||0),t0=performance.now();
+(function f(n){const p=Math.min(1,(n-t0)/1600),v=t*(1-Math.pow(1-p,3));el.textContent=v.toFixed(d);if(p<1)requestAnimationFrame(f)})(t0);cio.unobserve(el)}),{threshold:.6});
+document.querySelectorAll('[data-n]').forEach(e=>cio.observe(e));
+const ans=[],steps=[...document.querySelectorAll('.step')],pb=document.getElementById('pb');
+steps.forEach((st,i)=>st.querySelectorAll('button').forEach(b=>b.onclick=()=>{b.classList.add('sel');ans[i]=b.textContent;setTimeout(()=>{st.classList.remove('on');steps[i+1].classList.add('on');pb.style.width=(i+2)*33.4+'%';
+if(i==1){document.getElementById('sum').textContent='המטרה: '+ans[0]+'. מה מעניין אותך: '+ans[1]+'. לחצי, וההודעה תצא לניב מוכנה.';
+document.getElementById('go').href='https://wa.me/'+WA+'?text='+encodeURIComponent('היי ניב, הגעתי מהאתר. המטרה שלי: '+ans[0]+'. מעניין אותי: '+ans[1]+'. אשמח לשיחת היכרות')}},280)}));
+const now=new Date(),dd=now.getDay(),hh=now.getHours()+now.getMinutes()/60,op=document.getElementById('op');
+const isOpen=dd<5?(hh>=7&&hh<21):dd==5?(hh>=7&&hh<14):false;if(isOpen){op.classList.add('y');op.querySelector('span').textContent='פתוח עכשיו'}else op.querySelector('span').textContent='סגור עכשיו';
+</script><script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 const d=new Date().getDay();document.querySelectorAll('[data-d="'+d+'"]').forEach(li=>li.classList.add('today'));
