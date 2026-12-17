@@ -78,7 +78,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .mq span:nth-child(even){-webkit-text-stroke:1.2px #f3f1ec;color:transparent}
 @keyframes mq{to{transform:translateX(50%)}}
 section{padding:130px 5vw;position:relative}
-.eyb{font-size:13px;letter-spacing:3px;color:var(--mut);margin-bottom:18px;display:flex;gap:12px;align-items:center;font-weight:600}.eyb b{color:var(--acc)}
+.eyb{font-size:14px;letter-spacing:0;color:var(--mut);margin-bottom:18px;display:flex;gap:12px;align-items:center;font-weight:600}.eyb b{color:var(--acc)}
 h2{font-weight:900;font-size:clamp(38px,5.6vw,86px);line-height:.96;letter-spacing:-.035em}
 h2 em{font-style:normal;color:var(--acc)}
 .lead{color:#bdb9b0;font-size:19px;max-width:620px;margin-top:20px}
@@ -96,7 +96,7 @@ h2 em{font-style:normal;color:var(--acc)}
 .res{display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(160deg,#1d1f25,#121317);position:relative;overflow:hidden}
 .res:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:radial-gradient(#ff5a1f40,transparent 70%);top:-120px;left:-120px}
 .res .k{font-size:14px;color:var(--mut);position:relative}
-.price{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-2px;line-height:1;margin:10px 0 6px;position:relative;direction:ltr;text-align:right}
+.price{font-size:clamp(48px,6vw,84px);font-weight:900;letter-spacing:-2px;line-height:1;margin:10px 0 6px;position:relative}.price bdi{direction:ltr;unicode-bidi:isolate}.price span{font-size:.55em;margin-inline-start:6px}
 .price small{font-size:.4em;color:var(--mut);font-weight:600;letter-spacing:0}
 .inc{list-style:none;margin:18px 0 26px;position:relative}.inc li{display:flex;gap:10px;padding:6px 0;color:#d8d5cf;font-size:15px}.inc li:before{content:"✓";color:var(--ok);font-weight:900}
 .res .btn{position:relative}
@@ -219,7 +219,7 @@ footer{padding:60px 5vw 120px;border-top:1px solid var(--line);display:flex;just
    <button class="chip" data-a="520" data-b="900" data-i="מצבר עם אחריות|בדיקת אלטרנטור|התקנה במקום">מצבר</button>
   </div>
  </div>
- <div class="pane res"><div><div class="k" id="rk">טיפול תקופתי · פרטי קטן</div><div class="price" id="pr">₪390–590</div><div class="k">כולל מע״מ וחלקים</div><ul class="inc" id="inc"></ul></div>
+ <div class="pane res"><div><div class="k" id="rk">טיפול תקופתי · פרטי קטן</div><div class="price" id="pr"><bdi>390–590</bdi><span>₪</span></div><div class="k">כולל מע״מ וחלקים</div><ul class="inc" id="inc"></ul></div>
  <div><a class="btn a" id="bk" style="width:100%">לקבוע תור במחיר הזה</a><div class="note">המחיר הסופי נקבע אחרי אבחון ונשלח לאישורך לפני כל עבודה.</div></div></div>
 </div></section>
 
@@ -293,13 +293,13 @@ const ws=$$('#mf .w');function mfu(){const r=mf.getBoundingClientRect(),h=innerH
 addEventListener('scroll',mfu,{passive:true});mfu();
 /* tracker */
 const pl=$('#pl'),trk=$('#track'),st=$$('#steps li');let tmr;
-pl.addEventListener('input',()=>{let v=pl.value.replace(/\D/g,'').slice(0,8);pl.value=v.length>5?v.replace(/(\d{2,3})(\d{3})(\d{0,3})/,(m,a,b,c)=>a+'-'+b+(c?'-'+c:'')):v.length>2?v.slice(0,2)+'-'+v.slice(2):v;
+pl.addEventListener('input',()=>{let v=pl.value.replace(/\D/g,'').slice(0,8);pl.value=v.length==8?v.slice(0,3)+'-'+v.slice(3,5)+'-'+v.slice(5):v.length>5?v.slice(0,2)+'-'+v.slice(2,5)+'-'+v.slice(5):v.length>2?v.slice(0,2)+'-'+v.slice(2):v;
  clearTimeout(tmr);if(v.length>=7){tmr=setTimeout(run,350)}});
 function run(){trk.classList.add('on');$('#hint').textContent='מוטורה · עדכון אחרון לפני 4 דקות';st.forEach(l=>l.className='');st.forEach((l,i)=>setTimeout(()=>{l.classList.add('v');if(i<2)l.classList.add('d');if(i==2)l.classList.add('n')},120*i))}
 $('#appr').onclick=()=>{st[2].className='v d';st[3].className='v n';st[3].querySelector('time').textContent=new Date().toTimeString().slice(0,5);$('#appr').textContent='אושר ✓ התחלנו לעבוד';$('#appr').disabled=true;$('#appr').style.background='var(--ok)';$('#appr').style.color='#0c0d0f'};
 /* calculator */
 let mult=1,svc=$('#srv .chip.on'),carN='פרטי קטן';
-function calc(){const a=Math.round(svc.dataset.a*mult/10)*10,b=Math.round(svc.dataset.b*mult/10)*10;$('#pr').textContent='₪'+a.toLocaleString()+'–'+b.toLocaleString();$('#rk').textContent=svc.textContent+' · '+carN;
+function calc(){const a=Math.round(svc.dataset.a*mult/10)*10,b=Math.round(svc.dataset.b*mult/10)*10;$('#pr').innerHTML='<bdi>'+a.toLocaleString()+'–'+b.toLocaleString()+'</bdi><span>₪</span>';$('#rk').textContent=svc.textContent+' · '+carN;
  $('#inc').innerHTML=svc.dataset.i.split('|').map(x=>'<li>'+x+'</li>').join('');$('#bk').href=wa(`היי, אשמח לקבוע תור ל${svc.textContent} (${carN}). ראיתי באתר טווח של ₪${a}–${b}`);$('#bk').target='_blank'}
 $$('#car .chip').forEach(c=>c.onclick=()=>{$$('#car .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');mult=+c.dataset.m;carN=c.textContent.replace(/^\S+\s/,'');calc()});
 $$('#srv .chip').forEach(c=>c.onclick=()=>{$$('#srv .chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');svc=c;calc()});calc();
