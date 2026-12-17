@@ -186,9 +186,9 @@ footer{padding:60px 5vw 120px;border-top:1px solid var(--line);display:flex;just
   <div class="cta"><a class="btn a" data-wa="היי, אשמח לקבוע תור לטיפול"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>קביעת תור בוואטסאפ</a><a class="btn g" href="#price">כמה זה יעלה לי?</a></div>
  </div>
  <div class="trk" id="track">
-  <h3>איפה הרכב שלי? <small>מעקב חי</small></h3>
+  <h3>מתי הרכב שלי מוכן? <small>מעקב חי</small></h3>
   <div class="plate"><span>IL<br>ישראל</span><input id="pl" inputmode="numeric" maxlength="10" placeholder="12-345-67" aria-label="מספר רכב"></div>
-  <div class="hint" id="hint">הקלידו מספר רכב כדי לראות את הסטטוס (בדוגמה: כל מספר)</div>
+  <div class="hint" id="hint">השארת את הרכב במוסך? מקלידים את המספר ורואים מה הצוות עדכן: מה מצאו, כמה זה עולה ומתי מוכן. (בדוגמה: כל מספר עובד)</div>
   <ul class="steps" id="steps">
    <li><div class="dot"></div><div><b>הרכב התקבל</b><small>קילומטראז׳ 84,210 · נשמר עם תמונות</small></div><time>08:12</time></li>
    <li><div class="dot"></div><div><b>אבחון ממוחשב</b><small>נמצאו רפידות בלם שחוקות מלפנים</small></div><time>08:47</time></li>
@@ -295,7 +295,7 @@ addEventListener('scroll',mfu,{passive:true});mfu();
 const pl=$('#pl'),trk=$('#track'),st=$$('#steps li');let tmr;
 pl.addEventListener('input',()=>{let v=pl.value.replace(/\D/g,'').slice(0,8);pl.value=v.length==8?v.slice(0,3)+'-'+v.slice(3,5)+'-'+v.slice(5):v.length>5?v.slice(0,2)+'-'+v.slice(2,5)+'-'+v.slice(5):v.length>2?v.slice(0,2)+'-'+v.slice(2):v;
  clearTimeout(tmr);if(v.length>=7){tmr=setTimeout(run,350)}});
-function run(){trk.classList.add('on');$('#hint').textContent='מוטורה · עדכון אחרון לפני 4 דקות';st.forEach(l=>l.className='');st.forEach((l,i)=>setTimeout(()=>{l.classList.add('v');if(i<2)l.classList.add('d');if(i==2)l.classList.add('n')},120*i))}
+function run(){trk.classList.add('on');$('#hint').textContent='עודכן ע״י הצוות במוסך לפני 4 דקות';st.forEach(l=>l.className='');st.forEach((l,i)=>setTimeout(()=>{l.classList.add('v');if(i<2)l.classList.add('d');if(i==2)l.classList.add('n')},120*i))}
 $('#appr').onclick=()=>{st[2].className='v d';st[3].className='v n';st[3].querySelector('time').textContent=new Date().toTimeString().slice(0,5);$('#appr').textContent='אושר ✓ התחלנו לעבוד';$('#appr').disabled=true;$('#appr').style.background='var(--ok)';$('#appr').style.color='#0c0d0f'};
 /* calculator */
 let mult=1,svc=$('#srv .chip.on'),carN='פרטי קטן';
