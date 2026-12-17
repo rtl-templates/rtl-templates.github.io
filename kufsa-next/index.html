@@ -1,0 +1,504 @@
+<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>קופסה | הובלות במחיר סגור מראש</title>
+<meta name="description" content="מחשבון הובלה לפי מה שבאמת עובר: רהיטים, ארגזים, קומות ומרחק. מחיר סגור, צוות קבוע וביטוח מלא.">
+<meta property="og:title" content="קופסה | הובלות במחיר סגור מראש">
+<meta property="og:description" content="בוחרים מה עובר, מקבלים מחיר סגור תוך דקה. צוות קבוע, ביטוח מלא, בלי הפתעות.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1698917414969-feade59e3343?auto=format&fit=crop&w=1200&q=70">
+<meta name="theme-color" content="#f5f4f0">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--bg:#f5f4f0;--s1:#fff;--s2:#fbfaf7;--ink:#0d0f14;--mu:#5c606c;--mu2:#8a8e99;--ln:rgba(13,15,20,.08);--ln2:rgba(13,15,20,.14);--ac:#2340ff;--ac2:#6a7bff;--y:#ffd23f;--ok:#12b76a;--e:cubic-bezier(.16,1,.3,1);--sh:0 1px 2px rgba(13,15,20,.04),0 12px 32px -12px rgba(13,15,20,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+html,body{overflow-x:clip}
+body{background:var(--bg);color:var(--ink);font-family:Heebo,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}
+img{display:block;max-width:100%}
+::selection{background:var(--ac);color:#fff}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+section{position:relative;padding:120px 0}
+.demo{background:var(--ink);color:#a9adb8;text-align:center;font-size:12.5px;padding:7px 12px;position:relative;z-index:60}
+.demo b{color:#fff;font-weight:600}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--e),transform 1s var(--e)}
+.js .rv.in{opacity:1;transform:none}
+.ey{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:var(--ac);margin-bottom:18px}
+.ey:before{content:"";width:22px;height:1.5px;background:currentColor;opacity:.7}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;line-height:1.02}
+h2{font-size:clamp(38px,6.2vw,76px)}
+.mk{background:linear-gradient(transparent 62%,var(--y) 62%,var(--y) 92%,transparent 92%);padding:0 .06em}
+.bl{color:var(--ac)}
+.lead{color:var(--mu);font-size:clamp(17px,1.6vw,20px);max-width:600px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:54px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;border:0;cursor:pointer;transition:transform .4s var(--e),box-shadow .4s var(--e),background .3s;white-space:nowrap}
+.btn svg{width:19px;height:19px;flex:none}
+.btn.p{background:linear-gradient(180deg,#3953ff,#1f36ea);color:#fff;box-shadow:0 0 0 1px #1a30d6 inset,0 10px 28px -10px #2340ffaa}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 0 0 1px #1a30d6 inset,0 18px 40px -12px #2340ffcc}
+.btn.s{background:#fff;color:var(--ink);box-shadow:0 0 0 1px var(--ln2) inset,var(--sh)}
+.btn.s:hover{transform:translateY(-2px)}
+/* nav */
+.nav{position:fixed;top:44px;inset-inline:0;z-index:50;display:flex;justify-content:center;padding:0 14px;transition:top .5s var(--e)}
+.nav.s{top:12px}
+.nav .in{display:flex;align-items:center;gap:8px;width:min(1080px,100%);height:60px;padding:0 8px;padding-inline-start:16px;border-radius:999px;background:rgba(255,255,255,.72);backdrop-filter:blur(18px) saturate(180%);-webkit-backdrop-filter:blur(18px) saturate(180%);box-shadow:0 0 0 1px var(--ln) inset,0 20px 40px -24px rgba(13,15,20,.25)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px}
+.logo i{width:30px;height:30px;border-radius:9px;background:var(--ac);display:grid;place-items:center;box-shadow:0 6px 16px -4px #2340ff88}
+.logo i b{width:13px;height:13px;border:2.5px solid var(--y);border-radius:3px}
+.nl{display:flex;gap:4px;margin-inline-start:auto}
+.nl a{padding:8px 14px;border-radius:999px;font-size:14.5px;color:var(--mu);transition:.3s}
+.nl a:hover{color:var(--ink);background:var(--ln)}
+.nav .btn{height:44px;padding:0 20px;font-size:14.5px;margin-inline-start:8px}
+/* hero */
+.hero{position:relative;padding:170px 0 90px;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;background:radial-gradient(45% 50% at 25% 35%,#2340ff1f,transparent 70%),radial-gradient(35% 40% at 85% 20%,#ffd23f40,transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:64px 64px;-webkit-mask-image:radial-gradient(70% 60% at 50% 30%,#000 10%,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 30%,#000 10%,transparent 75%);opacity:.7}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:9px;height:34px;padding:0 14px;border-radius:999px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset,var(--sh);font-size:13.5px;font-weight:500}
+.st{color:#f5a400;letter-spacing:1px}
+.hero h1{font-size:clamp(50px,6.4vw,92px);margin-top:26px;letter-spacing:-.035em;line-height:1}
+.cta{display:flex;gap:12px;margin-top:36px;flex-wrap:wrap}
+.trust{display:flex;gap:26px;margin-top:40px;flex-wrap:wrap}
+.trust div{font-size:14px;color:var(--mu)}.trust b{display:block;font-size:24px;color:var(--ink);font-weight:800;letter-spacing:-.02em}
+/* phone */
+.ph-wrap{display:flex;justify-content:center;position:relative}
+.ph-wrap:before{content:"";position:absolute;width:75%;height:70%;top:15%;background:radial-gradient(closest-side,#2340ff40,transparent);filter:blur(30px);z-index:-1}
+.phone{width:min(340px,88vw);border-radius:56px;padding:11px;background:linear-gradient(150deg,#2d2f36,#0e0f13 45%,#25272d);box-shadow:0 0 0 1px #ffffff1a inset,0 50px 90px -30px rgba(13,15,20,.55),0 30px 70px -40px #2340ff88;transform:perspective(1400px) rotateY(-8deg) rotateX(4deg);transition:transform 1.2s var(--e)}
+.phone:hover{transform:perspective(1400px) rotateY(-2deg) rotateX(1deg)}
+.scr{border-radius:46px;background:#f7f7f9;overflow:hidden;position:relative;min-height:640px;padding:14px 18px 22px}
+.isl{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:104px;height:30px;border-radius:20px;background:#000;z-index:2}
+.sb{display:flex;justify-content:space-between;direction:ltr;font-size:13.5px;font-weight:700;padding:2px 14px 0;height:30px;align-items:center}
+.sb i{display:flex;gap:5px;align-items:center}.sb i b{display:block;width:22px;height:11px;border-radius:3px;box-shadow:0 0 0 1px #0009 inset;position:relative}.sb i b:after{content:"";position:absolute;inset:2px 6px 2px 2px;background:#000;border-radius:1px}
+.ah{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.ah small{display:block;font-size:12px;color:var(--mu2);font-weight:500}
+.ah strong{font-size:20px;font-weight:800;letter-spacing:-.02em}
+.eta{margin-top:16px;border-radius:22px;background:var(--ac);color:#fff;padding:18px;display:flex;align-items:center;gap:16px;box-shadow:0 14px 30px -14px #2340ffaa;position:relative;overflow:hidden}
+.eta:after{content:"";position:absolute;inset:-40% -30% auto auto;width:180px;height:180px;background:radial-gradient(closest-side,#ffffff30,transparent)}
+.ring{width:62px;height:62px;flex:none;position:relative}
+.ring svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ring circle{fill:none;stroke-width:6}
+.ring .bgc{stroke:#ffffff33}.ring .fg{stroke:var(--y);stroke-linecap:round;stroke-dasharray:170;stroke-dashoffset:170;transition:stroke-dashoffset 1.2s var(--e)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:17px;font-weight:800;line-height:1;text-align:center}
+.ring b small{display:block;font-size:9px;font-weight:600;opacity:.8}
+.eta strong{font-size:17px;display:block}.eta span{font-size:12.5px;opacity:.85}
+.crew{display:flex;align-items:center;gap:10px;margin-top:14px;font-size:12.5px;color:var(--mu)}
+.crew .av{display:flex}.crew .av i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:12px;font-weight:700;color:#fff;box-shadow:0 0 0 2px #f7f7f9;margin-inline-start:-8px}
+.crew .av i:first-child{margin:0}
+.steps{list-style:none;margin-top:14px}
+.steps li{display:grid;grid-template-columns:22px 1fr auto;gap:11px;align-items:start;padding:7px 0;position:relative;opacity:.35;transition:opacity .6s var(--e)}
+.steps li.v{opacity:1}
+.steps li:not(:last-child):after{content:"";position:absolute;right:10px;top:29px;bottom:-5px;width:2px;background:var(--ln2);border-radius:2px}
+.steps li.d:not(:last-child):after{background:var(--ok)}
+.steps .k{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 2px var(--ln2) inset;display:grid;place-items:center;margin-top:1px;background:#fff}
+.steps li.d .k{background:var(--ok);box-shadow:none}
+.steps li.d .k:after{content:"";width:9px;height:5px;border:2.2px solid #fff;border-top:0;border-right:0;transform:rotate(-45deg) translate(1px,-1px)}
+.steps li.n .k{box-shadow:0 0 0 2px var(--ac) inset}
+.steps li.n .k:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--ac);animation:blink 1.2s infinite}
+@keyframes blink{50%{opacity:.25}}
+.steps b{font-size:14.5px;font-weight:700;display:block;line-height:1.3}
+.steps small{font-size:12px;color:var(--mu);display:block;line-height:1.4}
+.steps time{font-size:12px;color:var(--mu2);direction:ltr;font-variant-numeric:tabular-nums}
+.lock{margin-top:12px;border-radius:18px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset;padding:14px 16px;display:flex;align-items:center;gap:12px}
+.lock i{width:38px;height:38px;border-radius:12px;background:#ffd23f33;display:grid;place-items:center;flex:none}
+.lock i svg{width:20px}
+.lock b{display:block;font-size:15px}.lock span{font-size:12px;color:var(--mu)}
+.lock bdi{margin-inline-start:auto;font-weight:800;font-size:18px;font-variant-numeric:tabular-nums}
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset,var(--sh)}
+.stats div{padding:28px 26px}
+.stats div+div{border-inline-start:1px solid var(--ln)}
+.stats b{display:block;font-size:clamp(32px,3.6vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.stats b span{color:var(--ac)}
+.stats small{color:var(--mu);font-size:14px;display:block;margin-top:8px}
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:64px}
+.card{position:relative;border-radius:28px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset,var(--sh);padding:32px;overflow:hidden;isolation:isolate;min-height:330px;display:flex;flex-direction:column;transition:transform .6s var(--e)}
+.card:hover{transform:translateY(-4px)}
+.card h3{font-size:26px;margin-top:auto;padding-top:24px}
+.card p{color:var(--mu);font-size:15.5px;margin-top:8px;max-width:420px}
+.c2{grid-column:span 2}
+.card.dk{background:var(--ink);color:#fff}.card.dk p{color:#a9adb8}
+.card.bl2{background:var(--ac);color:#fff}.card.bl2 p{color:#dfe3ff}
+.rcpt{border-radius:18px;background:var(--s2);box-shadow:0 0 0 1px var(--ln) inset;padding:16px 18px;font-size:14px;position:relative}
+.rcpt .row{display:flex;justify-content:space-between;color:var(--mu);padding:4px 0}
+.rcpt .row.t{border-top:1px dashed var(--ln2);margin-top:6px;padding-top:10px;color:var(--ink);font-weight:800;font-size:16px}
+.stamp{position:absolute;top:-14px;left:16px;background:var(--y);color:var(--ink);font-size:12px;font-weight:800;padding:6px 12px;border-radius:999px;transform:rotate(-6deg);box-shadow:var(--sh)}
+.card.img{padding:0;min-height:420px;color:#fff}
+.card.img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--e)}
+.card.img:hover img{transform:scale(1.05)}
+.card.img:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0000 35%,#000000d0 92%)}
+.card.img .tx{margin-top:auto;padding:32px}.card.img h3{padding:0}.card.img p{color:#e5e7ee}
+.chat{display:flex;flex-direction:column;gap:8px}
+.bub{max-width:88%;font-size:14px;line-height:1.45;padding:10px 13px;border-radius:16px;background:#f0f2f5;align-self:flex-start;border-start-start-radius:4px}
+.bub small{display:block;text-align:left;font-size:10.5px;color:var(--mu2);margin-top:3px}
+.bub.me{align-self:flex-end;background:#d9fdd3;border-start-start-radius:16px;border-start-end-radius:4px}
+.big{font-size:clamp(84px,9vw,124px);font-weight:900;letter-spacing:-.05em;line-height:.9}
+.mini-eta{display:flex;align-items:center;gap:18px}
+.mini-eta .ring{width:86px;height:86px}.mini-eta .ring b{font-size:22px}.mini-eta .ring .bgc{stroke:var(--ln2)}.mini-eta .ring .fg{stroke:var(--ac)}
+.mini-eta div{font-size:14px;color:var(--mu)}.mini-eta strong{display:block;font-size:18px;color:var(--ink)}
+/* calculator */
+#calc{background:linear-gradient(180deg,transparent,#ecebe5 15%,#ecebe5 85%,transparent)}
+.calc{display:grid;grid-template-columns:1.2fr .8fr;gap:18px;margin-top:64px;align-items:start}
+.pane{border-radius:28px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset,var(--sh);padding:30px}
+.pane+.pane{margin-top:18px}
+.ph{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:16px}
+.ph h3{font-size:20px;letter-spacing:-.01em}
+.ph button{border:0;background:none;color:var(--ac);font-weight:600;font-size:14px;cursor:pointer}
+.items{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.it{display:flex;align-items:center;justify-content:space-between;gap:8px;height:58px;padding:0 10px 0 8px;padding-inline-start:16px;border-radius:16px;background:var(--s2);box-shadow:0 0 0 1px var(--ln) inset;transition:box-shadow .3s,background .3s}
+.it.on{background:#2340ff0d;box-shadow:0 0 0 1.5px var(--ac) inset}
+.it span{font-size:15px;font-weight:600;line-height:1.2}.it span small{display:block;font-size:11.5px;color:var(--mu2);font-weight:500}
+.sp{display:flex;align-items:center;gap:2px;direction:ltr}
+.sp button{width:34px;height:34px;border-radius:50%;border:0;background:#fff;box-shadow:0 0 0 1px var(--ln2) inset;font-size:18px;font-weight:600;cursor:pointer;display:grid;place-items:center;transition:.2s;line-height:1}
+.sp button:active{transform:scale(.9)}
+.sp button.pl{background:var(--ink);color:#fff;box-shadow:none}
+.sp b{min-width:26px;text-align:center;font-size:16px;font-variant-numeric:tabular-nums}
+.rngw{margin-top:18px}
+.rngw .r{display:flex;justify-content:space-between;font-size:15px;font-weight:600}
+.rngw .r b{color:var(--ac);font-variant-numeric:tabular-nums}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:9px;background:linear-gradient(to left,var(--ac) var(--p,30%),#e6e6ea var(--p,30%));margin-top:14px;outline:0}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 0 0 1.5px var(--ac),0 4px 10px rgba(13,15,20,.2);cursor:pointer}
+input[type=range]::-moz-range-thumb{width:26px;height:26px;border-radius:50%;background:#fff;border:1.5px solid var(--ac);cursor:pointer}
+.bld{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bx{border-radius:18px;background:var(--s2);box-shadow:0 0 0 1px var(--ln) inset;padding:16px}
+.bx .t{font-size:13px;color:var(--mu);font-weight:600}
+.bx .fl{display:flex;justify-content:space-between;align-items:center;margin-top:10px;font-weight:700}
+.tg{display:flex;align-items:center;justify-content:space-between;margin-top:12px;font-size:14px;font-weight:600;cursor:pointer;user-select:none}
+.sw{width:44px;height:26px;border-radius:99px;background:#dcdce2;position:relative;transition:.3s;flex:none}
+.sw:after{content:"";position:absolute;top:3px;right:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:transform .35s var(--e)}
+.tg.on .sw{background:var(--ok)}.tg.on .sw:after{transform:translateX(-18px)}
+.ex{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ex .tg{margin:0;height:52px;padding:0 14px;border-radius:14px;background:var(--s2);box-shadow:0 0 0 1px var(--ln) inset}
+.res{position:sticky;top:96px;background:var(--ink);color:#fff;overflow:hidden;isolation:isolate;box-shadow:0 30px 60px -30px rgba(13,15,20,.6)}
+.res:before{content:"";position:absolute;inset:-30% -30% auto auto;width:340px;height:340px;background:radial-gradient(closest-side,#2340ff66,transparent);z-index:-1}
+.res .k{font-size:13px;color:#a9adb8;font-weight:500}
+.pr{font-size:clamp(50px,5.4vw,68px);font-weight:800;letter-spacing:-.035em;line-height:1;margin-top:10px;display:flex;align-items:baseline;gap:8px;font-variant-numeric:tabular-nums}
+.pr span{font-size:.45em;color:#a9adb8}
+.truck{margin-top:24px}
+.truck .tl{display:flex;justify-content:space-between;font-size:13px;color:#a9adb8;margin-bottom:8px}
+.truck .tl b{color:#fff}
+.tb{position:relative;height:54px;display:flex;align-items:flex-end;gap:4px;direction:ltr}
+.tb .box{flex:1;height:100%;border-radius:10px 4px 4px 10px;background:#ffffff14;box-shadow:0 0 0 1px #ffffff22 inset;overflow:hidden;position:relative}
+.tb .box i{position:absolute;inset:0 auto 0 0;width:0;background:repeating-linear-gradient(90deg,var(--y) 0 22px,#f0c22e 22px 24px);transition:width .9s var(--e)}
+.tb .cab{width:44px;height:38px;border-radius:4px 14px 6px 4px;background:#ffffff26;position:relative}
+.tb .cab:after{content:"";position:absolute;top:6px;right:6px;width:16px;height:12px;border-radius:2px 6px 2px 2px;background:#ffffff40}
+.chips{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+.chips span{font-size:13px;padding:7px 12px;border-radius:999px;background:#ffffff12;box-shadow:0 0 0 1px #ffffff1f inset}
+.lines{margin-top:20px;border-top:1px solid #ffffff1a;padding-top:14px;display:grid;gap:6px}
+.lines div{display:flex;justify-content:space-between;font-size:14px;color:#c9ccd6}
+.lines bdi{font-variant-numeric:tabular-nums}
+.res .btn{width:100%;margin-top:24px}
+.note{font-size:12.5px;color:#8b8f9b;margin-top:12px;text-align:center}
+/* services */
+.sg{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:64px}
+.sv{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:3/4;display:flex;flex-direction:column;justify-content:flex-end;padding:22px;isolation:isolate;color:#fff}
+.sv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--e);background:#ddd}
+.sv:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#0000 40%,#000000c8 92%)}
+.sv:hover img{transform:scale(1.06)}
+.sv h3{font-size:21px}.sv p{font-size:13.5px;color:#e5e7ee;margin-top:4px}
+/* cinema */
+.cin{padding:0;height:min(92vh,860px);overflow:hidden;display:grid;place-items:center;isolation:isolate}
+.cin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(var(--sc,1.15))}
+.cin:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(80% 70% at 50% 50%,#0d0f14b3,#0d0f14f0),linear-gradient(180deg,var(--bg),transparent 18%,transparent 82%,var(--bg))}
+#mf{font-size:clamp(30px,4.6vw,60px);font-weight:800;letter-spacing:-.025em;line-height:1.18;max-width:1000px;text-align:center;padding:0 20px}
+#mf .wd{color:#ffffff33;transition:color .35s}
+#mf .wd.on{color:#fff}#mf .wd.o.on{color:var(--y)}
+/* day timeline */
+.day{max-width:820px;margin-top:64px;position:relative}
+.day:before{content:"";position:absolute;right:31px;top:10px;bottom:10px;width:2px;background:var(--ln2)}
+.day .fill{position:absolute;right:31px;top:10px;width:2px;height:0;background:var(--ac);transition:height .2s linear}
+.dstep{display:grid;grid-template-columns:64px 1fr;gap:24px;padding:22px 0;position:relative}
+.dstep time{width:64px;height:64px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--ln2) inset,var(--sh);display:grid;place-items:center;font-weight:800;font-size:15px;direction:ltr;position:relative;z-index:1;transition:.4s}
+.dstep.on time{background:var(--ac);color:#fff;box-shadow:0 10px 24px -10px #2340ffaa}
+.dstep small{color:var(--ac);font-weight:700;font-size:13px}
+.dstep h3{font-size:24px;margin-top:4px}.dstep p{color:var(--mu);margin-top:6px}
+/* reviews */
+.mq{overflow:hidden;margin-top:64px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq+.mq{margin-top:18px}
+.trkm{display:flex;gap:18px;width:max-content;animation:mq 60s linear infinite}
+.mq.rev .trkm{animation-direction:reverse}
+.mq:hover .trkm{animation-play-state:paused}
+@keyframes mq{to{transform:translateX(50%)}}
+.rvw{width:360px;flex:none;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--ln) inset;padding:26px;display:flex;flex-direction:column;gap:14px}
+.rvw p{font-size:16px;line-height:1.55}
+.rvw .who{display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14px;color:var(--mu)}
+.rvw .who b{display:block;color:var(--ink);font-weight:700;font-size:15px}
+.rvw .who i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;color:#fff}
+/* faq */
+.fq{max-width:860px;margin-top:56px}
+details{border-bottom:1px solid var(--ln2)}
+summary{list-style:none;cursor:pointer;padding:26px 0;font-size:clamp(18px,2vw,22px);font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary i{width:36px;height:36px;flex:none;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--ln2) inset;position:relative;transition:transform .5s var(--e),background .3s}
+summary i:before,summary i:after{content:"";position:absolute;inset:50% auto auto 50%;width:13px;height:2px;background:var(--ink);border-radius:2px;transform:translate(-50%,-50%)}
+summary i:after{transform:translate(-50%,-50%) rotate(90deg)}
+details[open] summary i{transform:rotate(45deg);background:var(--y)}
+details p{color:var(--mu);padding:0 0 28px;max-width:720px;font-size:16.5px}
+/* end */
+.end{border-radius:40px;padding:110px 40px;text-align:center;position:relative;overflow:hidden;isolation:isolate;background:var(--ac);color:#fff}
+.end:before{content:"";position:absolute;inset:auto -20% -70% -20%;height:120%;background:radial-gradient(closest-side,#ffd23f55,transparent);z-index:-1}
+.end:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:56px 56px;-webkit-mask-image:radial-gradient(60% 70% at 50% 100%,#000,transparent);mask-image:radial-gradient(60% 70% at 50% 100%,#000,transparent)}
+.end h2{font-size:clamp(42px,7vw,92px)}
+.end .lead{margin-inline:auto;color:#dfe3ff}
+.end .cta{justify-content:center}
+.end .btn.p{background:#fff;color:var(--ac);box-shadow:0 14px 30px -12px #0006}
+.end .btn.s{background:#ffffff1a;color:#fff;box-shadow:0 0 0 1px #ffffff40 inset}
+footer{padding:56px 0 120px;color:var(--mu2);font-size:14px}
+footer .w{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--ln2);padding-top:32px}
+footer .logo{color:var(--ink)}
+.stk{position:fixed;bottom:0;inset-inline:0;z-index:55;display:none;gap:10px;padding:12px 14px calc(12px + env(safe-area-inset-bottom));background:linear-gradient(180deg,transparent,var(--bg) 40%);transform:translateY(110%);transition:transform .6s var(--e)}
+.stk.on{transform:none}
+.stk .btn{flex:1;height:52px}.stk .btn.s{flex:.6}
+@media(max-width:1000px){
+ .nl{display:none}.hg{grid-template-columns:1fr;gap:70px}.hero{padding-top:150px}
+ .bento{grid-template-columns:1fr 1fr}.c2{grid-column:span 2}
+ .calc{grid-template-columns:1fr}.res{position:relative;top:0}
+ .sg{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:640px){
+ body{font-size:16px}section{padding:88px 0}.w{width:calc(100% - 32px)}
+ .nav{top:40px}.nav .in{height:56px}.nav .btn{height:42px;padding:0 16px}
+ .hero{padding:128px 0 60px}.hero h1{font-size:clamp(44px,12.5vw,60px)}
+ .cta .btn{flex:1}
+ .phone{transform:none}.phone:hover{transform:none}
+ .stats{grid-template-columns:1fr 1fr;margin-top:64px}.stats div{padding:22px 20px}
+ .stats div:nth-child(3){border-inline-start:0}.stats div:nth-child(n+3){border-top:1px solid var(--ln)}
+ .bento{grid-template-columns:1fr}.c2{grid-column:auto}
+ .card{padding:26px;min-height:0}.card.img{min-height:380px}
+ .pane{padding:20px}.items{grid-template-columns:1fr}.bld,.ex{grid-template-columns:1fr}
+ .sg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:0 16px;scrollbar-width:none}
+ .sg::-webkit-scrollbar{display:none}.sv{flex:0 0 70%;scroll-snap-align:center}
+ .cin{height:78vh}
+ .day:before,.day .fill{right:25px}.dstep{grid-template-columns:52px 1fr;gap:16px}.dstep time{width:52px;height:52px;font-size:13px}.dstep h3{font-size:20px}
+ .rvw{width:290px;padding:22px}
+ .end{padding:80px 22px;border-radius:30px}
+ .stk{display:flex}
+ footer{padding-bottom:110px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.mq{overflow-x:auto}}
+</style></head><body>
+<div class="demo">אתר לדוגמה · <b>עסק בדוי</b> שנבנה כדי להראות מה אפשר לעשות</div>
+
+<nav class="nav" id="nav"><div class="in">
+ <a href="#top" class="logo"><i><b></b></i>קופסה</a>
+ <div class="nl"><a href="#calc">מחשבון הובלה</a><a href="#why">למה אנחנו</a><a href="#day">יום ההובלה</a><a href="#reviews">ממליצים</a><a href="#faq">שאלות</a></div>
+ <a class="btn p" href="#calc">מחיר תוך דקה</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="w hg">
+ <div>
+  <div class="pill rv"><span class="st">★★★★★</span> 4.9 · מעל 2,000 משפחות עברו איתנו</div>
+  <h1 class="rv">עוברים דירה.<br>בלי <span class="mk">כאב ראש.</span></h1>
+  <p class="lead rv">בוחרים מה עובר ומקבלים מחיר סגור תוך דקה. צוות קבוע שמגיע בזמן, וביטוח מלא על כל פריט. אתם רק מחזיקים את המפתחות.</p>
+  <div class="cta rv"><a class="btn p" href="#calc">לחשב מחיר עכשיו</a><a class="btn s" data-wa="היי, אני עובר דירה ואשמח לקבל הצעת מחיר"><svg viewBox="0 0 24 24" fill="#25d366"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.2.5.1.6 0l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>לדבר בוואטסאפ</a></div>
+  <div class="trust rv"><div><b>₪0</b>תוספות ביום ההובלה</div><div><b>100%</b>ביטוח תכולה</div><div><b>10%</b>הנחה על איחור</div></div>
+ </div>
+ <div class="ph-wrap rv"><div class="phone"><div class="scr" id="app">
+  <div class="isl"></div>
+  <div class="sb"><span>7:41</span><i><svg width="17" height="11" viewBox="0 0 17 11" fill="#000"><rect y="7" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="6" rx="1"/><rect x="9" y="2.5" width="3" height="8.5" rx="1"/><rect x="13.5" width="3" height="11" rx="1"/></svg><b></b></i></div>
+  <div class="ah"><div><small>קופסה · יום ההובלה</small><strong>רחוב הרצל 14 ← ויצמן 3</strong></div></div>
+  <div class="eta"><div class="ring"><svg viewBox="0 0 62 62"><circle class="bgc" cx="31" cy="31" r="27"/><circle class="fg" id="rg" cx="31" cy="31" r="27"/></svg><b><span id="eta">12</span><small>דק׳</small></b></div><div><strong id="ett">הצוות בדרך אליכם</strong><span id="ets">יגיעו בערך ב־07:53</span></div></div>
+  <div class="crew"><div class="av"><i style="background:#2340ff">א</i><i style="background:#12b76a">מ</i><i style="background:#f59e0b">ס</i></div>אבי, מוטי וסשה · אותו צוות כל היום</div>
+  <ul class="steps" id="steps">
+   <li><i class="k"></i><div><b>הצוות יצא לדרך</b><small>שלחנו תמונות ושמות בוואטסאפ</small></div><time>07:30</time></li>
+   <li><i class="k"></i><div><b>סיור ואריזה</b><small>עוטפים כל רהיט, מגינים על הקירות</small></div><time>08:00</time></li>
+   <li><i class="k"></i><div><b>בדרך לבית החדש</b><small>המשאית יצאה, 14 דקות נסיעה</small></div><time>11:10</time></li>
+   <li><i class="k"></i><div><b>פריקה והרכבה</b><small>כל ארגז נכנס לחדר הנכון</small></div><time>11:30</time></li>
+  </ul>
+  <div class="lock"><i><svg viewBox="0 0 24 24" fill="none" stroke="#b58900" stroke-width="2.2" stroke-linecap="round"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></i><div><b>מחיר סגור</b><span>לא משתנה ביום ההובלה</span></div><bdi>₪3,480</bdi></div>
+ </div></div></div>
+</div>
+<div class="w"><div class="stats rv">
+ <div><b data-c="12">0</b><small>שנים בשטח</small></div>
+ <div><b><span data-c="2140">0</span></b><small>משפחות עברו איתנו</small></div>
+ <div><b data-c="4.9" data-d="1">0</b><small>דירוג ממוצע</small></div>
+ <div><b><span data-c="96">0</span>%</b><small>הגיעו בזמן</small></div>
+</div></div>
+</header>
+
+<section id="calc"><div class="w">
+ <div class="ey rv">מחשבון הובלה</div>
+ <h2 class="rv">כמה תעלה <span class="mk">ההובלה שלכם?</span></h2>
+ <p class="lead rv">המחיר נקבע לפי מה שבאמת עובר, לא לפי מספר החדרים. מסמנים רהיטים וארגזים, קומות, מעלית ומרחק, ורואים מחיר.</p>
+ <div class="calc rv">
+  <div>
+   <div class="pane">
+    <div class="ph"><h3>מה עובר איתכם?</h3><button id="rst">איפוס</button></div>
+    <div class="items" id="items"></div>
+    <div class="rngw"><div class="r"><span>ארגזים</span><b id="bxv">30</b></div><input type="range" id="bxs" min="0" max="120" step="5" value="30" aria-label="מספר ארגזים"></div>
+   </div>
+   <div class="pane">
+    <div class="ph"><h3>הבניינים והדרך</h3></div>
+    <div class="bld">
+     <div class="bx"><div class="t">יוצאים מ־</div><div class="fl"><span>קומה</span><div class="sp"><button data-f="a" data-s="-1">−</button><b id="fa">2</b><button class="pl" data-f="a" data-s="1">+</button></div></div><div class="tg on" id="la"><span>יש מעלית</span><i class="sw"></i></div></div>
+     <div class="bx"><div class="t">עוברים ל־</div><div class="fl"><span>קומה</span><div class="sp"><button data-f="b" data-s="-1">−</button><b id="fb">4</b><button class="pl" data-f="b" data-s="1">+</button></div></div><div class="tg" id="lb"><span>יש מעלית</span><i class="sw"></i></div></div>
+    </div>
+    <div class="rngw"><div class="r"><span>מרחק בין הדירות</span><b id="kmv">15 ק״מ</b></div><input type="range" id="km" min="1" max="200" value="15" aria-label="מרחק בקילומטרים"></div>
+   </div>
+   <div class="pane">
+    <div class="ph"><h3>תוספות</h3></div>
+    <div class="ex">
+     <div class="tg" data-x="pack"><span>אריזה מלאה על ידינו</span><i class="sw"></i></div>
+     <div class="tg on" data-x="asm"><span>פירוק והרכבה</span><i class="sw"></i></div>
+     <div class="tg" data-x="crane"><span>מנוף</span><i class="sw"></i></div>
+     <div class="tg" data-x="piano"><span>פסנתר או כספת</span><i class="sw"></i></div>
+    </div>
+   </div>
+  </div>
+  <div class="pane res" id="res">
+   <div class="k">מחיר משוער · כולל מע״מ</div>
+   <div class="pr"><bdi id="pr">0</bdi><span>₪</span></div>
+   <div class="truck"><div class="tl"><span id="tk">משאית 12 טון</span><b id="tf">0% מלאה</b></div><div class="tb"><div class="box"><i id="tbar"></i></div><div class="cab"></div></div></div>
+   <div class="chips"><span id="cv">נפח 0 מ״ק</span><span id="cc">צוות של 3</span><span id="ch">כ־5 שעות</span></div>
+   <div class="lines" id="lines"></div>
+   <a class="btn p" id="bk" style="background:#fff;color:var(--ink);box-shadow:none">לשריין תאריך במחיר הזה</a>
+   <div class="note">המחיר נסגר סופית אחרי שיחת וידאו של 5 דקות, ומאותו רגע הוא לא משתנה.</div>
+  </div>
+ </div>
+</div></section>
+
+<section id="why"><div class="w">
+ <div class="ey rv">למה קופסה</div>
+ <h2 class="rv">שלושה דברים שמבטיחים.<br><span class="bl">ועומדים בהם.</span></h2>
+ <div class="bento">
+  <div class="card c2 rv"><div class="rcpt" style="max-width:420px"><span class="stamp">סגור ✓</span><div class="row"><span>הובלה ונפח · 24 מ״ק</span><bdi>₪2,280</bdi></div><div class="row"><span>קומות</span><bdi>₪520</bdi></div><div class="row"><span>פירוק והרכבה</span><bdi>₪680</bdi></div><div class="row t"><span>סה״כ</span><bdi>₪3,480</bdi></div></div><h3>מחיר סגור. באמת.</h3><p>המחיר שסגרנו הוא המחיר שתשלמו. גם אם לקח יותר זמן, וגם אם הייתה עוד קופסה.</p></div>
+  <div class="card dk rv"><div class="mini-eta"><div class="ring"><svg viewBox="0 0 62 62"><circle class="bgc" cx="31" cy="31" r="27" style="stroke:#ffffff26"/><circle class="fg" cx="31" cy="31" r="27" style="stroke:var(--y);stroke-dashoffset:40"/></svg><b>12<small>דק׳</small></b></div><div style="color:#a9adb8"><strong style="color:#fff">הצוות בדרך</strong>מקבלים הודעה כשיוצאים</div></div><h3>מגיעים בזמן.</h3><p>רואים בזמן אמת מתי הצוות מגיע. איחור של יותר מחצי שעה? 10% הנחה.</p></div>
+  <div class="card img rv"><img loading="lazy" src="https://images.unsplash.com/photo-1694715669993-ea0022b470f7?auto=format&fit=crop&w=900&q=70" alt="אריזת רהיטים"><div class="tx"><h3>עוטפים כל רהיט.</h3><p>שמיכות, ניילון ופינות מגן. גם על הקירות והמעלית.</p></div></div>
+  <div class="card rv"><div class="chat"><div class="bub">בוקר טוב! הצוות יצא אליכם. אבי, מוטי וסשה, יגיעו ב־07:53<small>07:30</small></div><div class="bub me">מעולה, מחכים עם קפה ☕<small>07:31</small></div></div><h3>הכל בוואטסאפ.</h3><p>בלי אפליקציה ובלי לרדוף אחרי אף אחד בטלפון.</p></div>
+  <div class="card bl2 rv"><div class="big">100%</div><h3>ביטוח על הכל.</h3><p>כל פריט מבוטח מהרגע שיצא מהדירה ועד שהונח במקום. בלי אותיות קטנות.</p></div>
+ </div>
+</div></section>
+
+<section id="services" style="padding-top:20px"><div class="w">
+ <div class="ey rv">מה עושים</div>
+ <h2 class="rv">מהארגז הראשון<br><span class="bl">ועד המדף האחרון.</span></h2>
+ <div class="sg">
+  <a class="sv rv" data-wa="היי, אשמח להצעת מחיר להובלת דירה"><img loading="lazy" src="https://images.unsplash.com/photo-1714647211902-bb711d643a17?auto=format&fit=crop&w=700&q=65" alt=""><h3>הובלת דירות</h3><p>בכל הארץ, בכל גודל.</p></a>
+  <a class="sv rv" data-wa="היי, אשמח לשירות אריזה מלאה"><img loading="lazy" src="https://images.unsplash.com/photo-1694715669993-ea0022b470f7?auto=format&fit=crop&w=700&q=65" alt=""><h3>אריזה מקצועית</h3><p>ארגזים ונייר עלינו.</p></a>
+  <a class="sv rv" data-wa="היי, אשמח לפירוק והרכבה של רהיטים"><img loading="lazy" src="https://images.unsplash.com/photo-1766040923580-16ad32fae8b4?auto=format&fit=crop&w=700&q=65" alt=""><h3>פירוק והרכבה</h3><p>ארונות, מיטות ומדפים.</p></a>
+  <a class="sv rv" data-wa="היי, יש לי ארגזים ואשמח לשמוע על ארגזים חינם"><img loading="lazy" src="https://images.unsplash.com/photo-1730154838368-c37b1fdebcf6?auto=format&fit=crop&w=700&q=65" alt=""><h3>ארגזים חינם</h3><p>20 ארגזים, 3 ימים לפני.</p></a>
+  <a class="sv rv" data-wa="היי, אשמח לשמוע על אחסון"><img loading="lazy" src="https://images.unsplash.com/photo-1783473007464-1dbf2ff30dec?auto=format&fit=crop&w=700&q=65" alt=""><h3>אחסון</h3><p>לשבוע, לחודש או לשנה.</p></a>
+ </div>
+</div></section>
+
+<section class="cin" id="cin"><img loading="lazy" src="https://images.unsplash.com/photo-1698917414969-feade59e3343?auto=format&fit=crop&w=2000&q=70" alt="">
+ <p id="mf">מעבר דירה הוא אחד הימים הכי לחוצים בחיים. אצלנו יש <span class="o">מחיר שלא זז,</span> צוות <span class="o">שמגיע בזמן,</span> ואתם פשוט <span class="o">נכנסים הביתה.</span></p>
+</section>
+
+<section id="day"><div class="w">
+ <div class="ey rv">יום ההובלה</div>
+ <h2 class="rv">ככה נראה <span class="mk">היום שלכם.</span></h2>
+ <div class="day" id="dayl"><i class="fill" id="dfill"></i>
+  <div class="dstep rv"><time>07:00</time><div><small>הודעה בוואטסאפ</small><h3>הצוות יצא לדרך</h3><p>שמות, תמונות של הצוות וזמן הגעה משוער. בלי לנחש.</p></div></div>
+  <div class="dstep rv"><time>07:30</time><div><small>סיור קצר</small><h3>עוברים יחד על הדירה</h3><p>מסמנים מה עובר, מה שביר ומה הולך לאיזה חדר.</p></div></div>
+  <div class="dstep rv"><time>08:00</time><div><small>אריזה והעמסה</small><h3>עוטפים כל רהיט</h3><p>שמיכות, ניילון ופינות מגן. גם על הקירות והמעלית.</p></div></div>
+  <div class="dstep rv"><time>11:30</time><div><small>פריקה</small><h3>הכל נכנס לחדר הנכון</h3><p>מרכיבים מיטות וארונות, ומפנים את כל האריזות.</p></div></div>
+  <div class="dstep rv"><time>13:00</time><div><small>סיום</small><h3>אתם בבית החדש</h3><p>משלמים רק אחרי שבדקתם שהכל במקום.</p></div></div>
+ </div>
+</div></section>
+
+<section id="reviews" style="overflow:hidden;padding-top:40px"><div class="w">
+ <div class="ey rv">ממליצים</div>
+ <h2 class="rv">מה אומרים <span class="mk">אחרי ההובלה.</span></h2>
+</div>
+ <div class="mq"><div class="trkm" id="m1"></div></div>
+ <div class="mq rev"><div class="trkm" id="m2"></div></div>
+</section>
+
+<section id="faq" style="padding-top:40px"><div class="w">
+ <div class="ey rv">שאלות</div>
+ <h2 class="rv">לפני <span class="mk">שאורזים.</span></h2>
+ <div class="fq rv">
+  <details><summary>המחיר באמת לא משתנה ביום ההובלה?<i></i></summary><p>לא. אחרי שיחת הווידאו המחיר נסגר בכתב. אם יש פריט שלא סיפרתם עליו, נוביל אותו בלי תוספת עד גודל של ארגז אחד.</p></details>
+  <details><summary>למה המחיר לפי פריטים ולא לפי חדרים?<i></i></summary><p>כי דירת שלושה חדרים יכולה להיות חצי ריקה או מלאה עד התקרה. מה שקובע זה כמה עובר, כמה קומות ואם יש מעלית. ככה המחיר הוגן לכולם.</p></details>
+  <details><summary>כמה זמן מראש צריך להזמין?<i></i></summary><p>מומלץ שבועיים, ובסוף החודש שלושה. לפעמים יש מקום גם למחר, אז שווה לבדוק.</p></details>
+  <details><summary>מה קורה אם משהו נשבר?<i></i></summary><p>כל התכולה מבוטחת. מצלמים, שולחים לנו, ואנחנו מטפלים בזה מול הביטוח תוך 14 יום.</p></details>
+ </div>
+</div></section>
+
+<section style="padding-top:20px"><div class="w"><div class="end rv">
+ <h2>הדירה החדשה מחכה.<br>אנחנו נביא אליה הכל.</h2>
+ <p class="lead">מחיר סגור תוך דקה, ושריון תאריך בהודעה אחת.</p>
+ <div class="cta"><a class="btn p" href="#calc">לחשב מחיר</a><a class="btn s" data-wa="היי, אני עובר דירה ואשמח לקבל הצעת מחיר">וואטסאפ</a></div>
+</div></div></section>
+
+<footer><div class="w"><a href="#top" class="logo"><i><b></b></i>קופסה</a><span>אתר לדוגמה. העסק, המחירים והביקורות בדויים.</span></div></footer>
+
+<div class="stk" id="stk"><a class="btn p" id="stkp" href="#calc">מחיר תוך דקה</a><a class="btn s" data-wa="היי, אני עובר דירה ואשמח לקבל הצעת מחיר">וואטסאפ</a></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+$$('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
+const nav=$('#nav'),stk=$('#stk');
+/* reveal */
+function watch(els,f,th){if(!('IntersectionObserver' in window)){els.forEach(f);return}const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){f(e.target);o.unobserve(e.target)}}),{threshold:th||.15,rootMargin:'0px 0px -5% 0px'});els.forEach(el=>o.observe(el))}
+$$('.rv').forEach((el,i)=>el.style.transitionDelay=(i%3)*80+'ms');
+watch($$('.rv'),el=>el.classList.add('in'));
+/* counters */
+watch($$('[data-c]'),el=>{const t=+el.dataset.c,d=+el.dataset.d||0,s=performance.now();(function f(n){const p=Math.min(1,(n-s)/1700),v=t*(1-Math.pow(1-p,4));el.textContent=d?v.toFixed(d):Math.round(v).toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(s)},.5);
+/* hero app */
+const st=$$('#steps li'),rg=$('#rg');
+function play(){let eta=12;st.forEach(l=>l.className='');st[0].className='v n';rg.style.strokeDashoffset=170;
+ setTimeout(()=>{rg.style.strokeDashoffset=60},300);
+ const iv=setInterval(()=>{eta-=1;$('#eta').textContent=Math.max(eta,0);rg.style.strokeDashoffset=Math.max(0,170-170*(12-eta)/12*.9+0);if(eta<=0){clearInterval(iv);$('#ett').textContent='הצוות הגיע!';$('#ets').textContent='מתחילים בסיור קצר';rg.style.strokeDashoffset=0;
+  let i=0;(function nx(){st.forEach((l,j)=>{l.className=j<i?'v d':j==i?'v n':''});if(i<st.length-1){i++;setTimeout(nx,1300)}})()}},420)}
+watch([$('#app')],()=>setTimeout(play,700));
+/* calculator */
+const IT=[['מקרר','',1.1,1],['מכונת כביסה','',.6,1],['מייבש','',.5,0],['ספה','2 עד 3 מושבים',1.8,1],['כורסה','',.7,1],['מיטה זוגית','כולל מזרן',1.6,1],['מיטת יחיד','כולל מזרן',.9,1],['ארון בגדים','לכל דלת',.5,6],['שולחן אוכל','',.9,1],['כיסא','',.2,6],['שידה או קומודה','',.6,2],['טלוויזיה','',.3,2],['שולחן עבודה','',.6,1],['מכונת כלים','',.5,0]];
+const DEF=IT.map(x=>x[3]);let cnt=DEF.slice();
+const box=$('#items');
+box.innerHTML=IT.map((x,i)=>`<div class="it" data-i="${i}"><span>${x[0]}${x[1]?`<small>${x[1]}</small>`:''}</span><div class="sp"><button data-d="-1" aria-label="פחות">−</button><b>0</b><button class="pl" data-d="1" aria-label="עוד">+</button></div></div>`).join('');
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const r=b.closest('.it'),i=+r.dataset.i;cnt[i]=Math.max(0,Math.min(30,cnt[i]+ +b.dataset.d));calc()});
+const S={a:2,b:4,la:true,lb:false,km:15,bx:30,x:{pack:false,asm:true,crane:false,piano:false}};
+$$('[data-f]').forEach(b=>b.onclick=()=>{const k=b.dataset.f;S[k]=Math.max(0,Math.min(20,S[k]+ +b.dataset.s));calc()});
+['la','lb'].forEach(id=>$('#'+id).onclick=function(){S[id]=!S[id];calc()});
+$$('[data-x]').forEach(t=>t.onclick=()=>{S.x[t.dataset.x]=!S.x[t.dataset.x];calc()});
+const km=$('#km'),bxs=$('#bxs');
+km.oninput=()=>{S.km=+km.value;calc()};bxs.oninput=()=>{S.bx=+bxs.value;calc()};
+$('#rst').onclick=()=>{cnt=DEF.slice();S.bx=30;bxs.value=30;calc()};
+let cur=0;const fm=n=>'₪'+n.toLocaleString('en-US');
+function tween(to){const from=cur,s=performance.now();cur=to;(function f(n){const p=Math.min(1,(n-s)/600),v=Math.round((from+(to-from)*(1-Math.pow(1-p,3)))/10)*10;$('#pr').textContent=v.toLocaleString('en-US');if(p<1)requestAnimationFrame(f)})(s)}
+function calc(){
+ $$('.it').forEach((r,i)=>{r.querySelector('b').textContent=cnt[i];r.classList.toggle('on',cnt[i]>0)});
+ $('#fa').textContent=S.a;$('#fb').textContent=S.b;$('#la').classList.toggle('on',S.la);$('#lb').classList.toggle('on',S.lb);
+ $$('[data-x]').forEach(t=>t.classList.toggle('on',S.x[t.dataset.x]));
+ $('#kmv').textContent=S.km+' ק״מ';$('#bxv').textContent=S.bx;
+ km.style.setProperty('--p',(S.km-1)/199*100+'%');bxs.style.setProperty('--p',S.bx/120*100+'%');
+ let vol=IT.reduce((a,x,i)=>a+x[2]*cnt[i],0)+S.bx*.07;vol=Math.round(vol*10)/10;
+ const load=Math.round((450+vol*95)/10)*10;
+ const fl=f=>f*vol*(f>0?1:0);
+ const floors=Math.round(((S.la?2:9)*fl(S.a)+(S.lb?2:9)*fl(S.b))/10)*10;
+ const dist=Math.round((S.km*4+Math.max(0,S.km-10)*6)/10)*10;
+ const doors=cnt[7],beds=cnt[5]+cnt[6];
+ const ex=(S.x.pack?Math.round((S.bx*12+vol*25)/10)*10:0)+(S.x.asm?doors*45+beds*90:0)+(S.x.crane?650:0)+(S.x.piano?900:0);
+ const tot=vol<=0?0:load+floors+dist+ex;tween(tot);
+ const tr=vol<=14?['משאית קטנה (3.5 טון)',18]:vol<=32?['משאית 12 טון',35]:['משאית 15 טון',50];
+ const fillP=Math.min(100,Math.round(vol/tr[1]*100));$('#tk').textContent=tr[0];$('#tf').textContent=fillP+'% מלאה';$('#tbar').style.width=fillP+'%';
+ const crew=vol<10?2:vol<25?3:vol<40?4:5;const hrs=Math.max(2,Math.round((vol/(crew*1.7)+S.km/45+((S.la?0:S.a)+(S.lb?0:S.b))*.15)*2)/2);
+ $('#cv').textContent='נפח '+vol+' מ״ק';$('#cc').textContent='צוות של '+crew;$('#ch').textContent='כ־'+hrs+' שעות';
+ const L=[['הובלה ונפח',load],['קומות'+((!S.la&&S.a)||(!S.lb&&S.b)?' (בלי מעלית)':''),floors],['מרחק',dist],['תוספות',ex]].filter(x=>x[1]>0);
+ $('#lines').innerHTML=L.map(x=>`<div><span>${x[0]}</span><bdi>${fm(x[1])}</bdi></div>`).join('');
+ const list=IT.map((x,i)=>cnt[i]?`${x[0]} ×${cnt[i]}`:'').filter(Boolean).join(', ');
+ $('#bk').href=wa(`היי, אשמח לשריין תאריך להובלה. ראיתי באתר מחיר של ${fm(tot)}.\nפריטים: ${list}, ${S.bx} ארגזים.\nמקומה ${S.a} (${S.la?'עם':'בלי'} מעלית) לקומה ${S.b} (${S.lb?'עם':'בלי'} מעלית), ${S.km} ק״מ.`);$('#bk').target='_blank';$('#bk').rel='noopener';
+ $('#stkp').textContent=tot?'לשריין · '+fm(tot):'מחיר תוך דקה';$('#stkp').href=tot?$('#bk').href:'#calc';if(tot){$('#stkp').target='_blank'}
+}
+calc();
+/* scroll effects */
+const mf=$('#mf'),cin=$('#cin'),cimg=cin.querySelector('img'),dl=$('#dayl'),df=$('#dfill'),ds=$$('.dstep');
+mf.innerHTML=mf.innerHTML.replace(/<span class="o">(.*?)<\/span>|([^\s<]+)/g,(m,o,w)=>o?o.split(' ').map(x=>`<span class="wd o">${x}</span>`).join(' '):`<span class="wd">${w}</span>`);
+const ws=$$('#mf .wd');let tk=false;
+function onS(){tk=false;const h=innerHeight;nav.classList.toggle('s',scrollY>30);stk.classList.toggle('on',scrollY>h*.9);
+ let r=cin.getBoundingClientRect();if(r.bottom>0&&r.top<h){const p=Math.min(1,Math.max(0,(h-r.top)/(r.height+h)));cimg.style.setProperty('--sc',1.15-p*.15);const q=Math.min(1,Math.max(0,(h*.8-r.top)/(r.height*.75)));const n=Math.round(q*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',i<n))}
+ r=dl.getBoundingClientRect();if(r.bottom>0&&r.top<h){const y=Math.min(r.height-20,Math.max(0,h*.6-r.top));df.style.height=y+'px';ds.forEach(s=>s.classList.toggle('on',s.offsetTop+32<=y+10))}}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});onS();
+/* reviews */
+const R=[['קיבלנו מחיר באתר, שיחת וידאו של חמש דקות, וזהו. ביום ההובלה שילמנו בדיוק את הסכום הזה. אף שקל יותר.','נועה ויואב','ראשון לציון','#2340ff'],
+['ראיתי בוואטסאפ מתי הצוות יוצא ומתי מגיע. אחרי שתי הובלות סיוט, זו הראשונה שבה לא התעצבנתי.','רונית','חולון','#12b76a'],
+['עלו 7 קומות בלי מעלית עם ספה של 3 מטר, וגם הרכיבו את הארון. מקצוענים אמיתיים.','עומר','תל אביב','#f59e0b'],
+['אהבתי שהמחיר היה לפי מה שבאמת עבר. הדירה שלנו גדולה אבל כמעט ריקה, ושילמנו בהתאם.','דנה','רמת גן','#e11d74'],
+['הגיעו עשר דקות לפני הזמן, עטפו את המעלית ואת הקירות ולא נשארה שריטה אחת.','איתי','בת ים','#7c3aed'],
+['קיבלנו 20 ארגזים הביתה שלושה ימים לפני. זה לבד חסך לנו סיבוב בכל הסופרים בעיר.','שירן ומתן','נס ציונה','#0ea5e9']];
+const card=r=>`<div class="rvw"><span class="st">★★★★★</span><p>"${r[0]}"</p><div class="who"><i style="background:${r[3]}">${r[1][0]}</i><div><b>${r[1]}</b>${r[2]}</div></div></div>`;
+const h1=R.map(card).join(''),h2=R.slice(3).concat(R.slice(0,3)).map(card).join('');
+$('#m1').innerHTML=h1+h1;$('#m2').innerHTML=h2+h2;
+</script></body></html>
